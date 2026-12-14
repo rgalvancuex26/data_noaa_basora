@@ -1,0 +1,281 @@
+﻿Ciudad;Año;Variable;Días esperados;Días válidos;Días sin dato;Cobertura (%)
+Bagdad;2011;Amplitud térmica (°C);365;365;0;100,00
+Bagdad;2011;Precipitación con cobertura de 24 h (mm);365;283;82;77,53
+Bagdad;2011;Precipitación registrada (mm);365;365;0;100,00
+Bagdad;2011;Presión media al nivel del mar (hPa);365;363;2;99,45
+Bagdad;2011;Punto de rocío medio (°C);365;365;0;100,00
+Bagdad;2011;Temperatura media (°C);365;365;0;100,00
+Bagdad;2011;Temperatura máxima (°C);365;365;0;100,00
+Bagdad;2011;Temperatura mínima (°C);365;365;0;100,00
+Bagdad;2011;Velocidad media del viento (m/s);365;365;0;100,00
+Bagdad;2011;Velocidad máxima sostenida del viento (m/s);365;365;0;100,00
+Bagdad;2012;Amplitud térmica (°C);366;366;0;100,00
+Bagdad;2012;Precipitación con cobertura de 24 h (mm);366;275;91;75,14
+Bagdad;2012;Precipitación registrada (mm);366;366;0;100,00
+Bagdad;2012;Presión media al nivel del mar (hPa);366;361;5;98,63
+Bagdad;2012;Punto de rocío medio (°C);366;366;0;100,00
+Bagdad;2012;Temperatura media (°C);366;366;0;100,00
+Bagdad;2012;Temperatura máxima (°C);366;366;0;100,00
+Bagdad;2012;Temperatura mínima (°C);366;366;0;100,00
+Bagdad;2012;Velocidad media del viento (m/s);366;366;0;100,00
+Bagdad;2012;Velocidad máxima sostenida del viento (m/s);366;365;1;99,73
+Bagdad;2013;Amplitud térmica (°C);365;365;0;100,00
+Bagdad;2013;Precipitación con cobertura de 24 h (mm);365;271;94;74,25
+Bagdad;2013;Precipitación registrada (mm);365;365;0;100,00
+Bagdad;2013;Presión media al nivel del mar (hPa);365;360;5;98,63
+Bagdad;2013;Punto de rocío medio (°C);365;365;0;100,00
+Bagdad;2013;Temperatura media (°C);365;365;0;100,00
+Bagdad;2013;Temperatura máxima (°C);365;365;0;100,00
+Bagdad;2013;Temperatura mínima (°C);365;365;0;100,00
+Bagdad;2013;Velocidad media del viento (m/s);365;365;0;100,00
+Bagdad;2013;Velocidad máxima sostenida del viento (m/s);365;365;0;100,00
+Bagdad;2014;Amplitud térmica (°C);365;364;1;99,73
+Bagdad;2014;Precipitación con cobertura de 24 h (mm);365;285;80;78,08
+Bagdad;2014;Precipitación registrada (mm);365;364;1;99,73
+Bagdad;2014;Presión media al nivel del mar (hPa);365;54;311;14,79
+Bagdad;2014;Punto de rocío medio (°C);365;364;1;99,73
+Bagdad;2014;Temperatura media (°C);365;364;1;99,73
+Bagdad;2014;Temperatura máxima (°C);365;364;1;99,73
+Bagdad;2014;Temperatura mínima (°C);365;364;1;99,73
+Bagdad;2014;Velocidad media del viento (m/s);365;364;1;99,73
+Bagdad;2014;Velocidad máxima sostenida del viento (m/s);365;364;1;99,73
+Bagdad;2015;Amplitud térmica (°C);365;361;4;98,90
+Bagdad;2015;Precipitación con cobertura de 24 h (mm);365;297;68;81,37
+Bagdad;2015;Precipitación registrada (mm);365;361;4;98,90
+Bagdad;2015;Presión media al nivel del mar (hPa);365;49;316;13,42
+Bagdad;2015;Punto de rocío medio (°C);365;361;4;98,90
+Bagdad;2015;Temperatura media (°C);365;361;4;98,90
+Bagdad;2015;Temperatura máxima (°C);365;361;4;98,90
+Bagdad;2015;Temperatura mínima (°C);365;361;4;98,90
+Bagdad;2015;Velocidad media del viento (m/s);365;361;4;98,90
+Bagdad;2015;Velocidad máxima sostenida del viento (m/s);365;361;4;98,90
+Bagdad;2016;Amplitud térmica (°C);366;366;0;100,00
+Bagdad;2016;Precipitación con cobertura de 24 h (mm);366;301;65;82,24
+Bagdad;2016;Precipitación registrada (mm);366;364;2;99,45
+Bagdad;2016;Presión media al nivel del mar (hPa);366;80;286;21,86
+Bagdad;2016;Punto de rocío medio (°C);366;366;0;100,00
+Bagdad;2016;Temperatura media (°C);366;366;0;100,00
+Bagdad;2016;Temperatura máxima (°C);366;366;0;100,00
+Bagdad;2016;Temperatura mínima (°C);366;366;0;100,00
+Bagdad;2016;Velocidad media del viento (m/s);366;366;0;100,00
+Bagdad;2016;Velocidad máxima sostenida del viento (m/s);366;366;0;100,00
+Bagdad;2017;Amplitud térmica (°C);365;365;0;100,00
+Bagdad;2017;Precipitación con cobertura de 24 h (mm);365;282;83;77,26
+Bagdad;2017;Precipitación registrada (mm);365;362;3;99,18
+Bagdad;2017;Presión media al nivel del mar (hPa);365;213;152;58,36
+Bagdad;2017;Punto de rocío medio (°C);365;365;0;100,00
+Bagdad;2017;Temperatura media (°C);365;365;0;100,00
+Bagdad;2017;Temperatura máxima (°C);365;365;0;100,00
+Bagdad;2017;Temperatura mínima (°C);365;365;0;100,00
+Bagdad;2017;Velocidad media del viento (m/s);365;365;0;100,00
+Bagdad;2017;Velocidad máxima sostenida del viento (m/s);365;364;1;99,73
+Bagdad;2018;Amplitud térmica (°C);365;363;2;99,45
+Bagdad;2018;Precipitación con cobertura de 24 h (mm);365;239;126;65,48
+Bagdad;2018;Precipitación registrada (mm);365;351;14;96,16
+Bagdad;2018;Presión media al nivel del mar (hPa);365;272;93;74,52
+Bagdad;2018;Punto de rocío medio (°C);365;363;2;99,45
+Bagdad;2018;Temperatura media (°C);365;363;2;99,45
+Bagdad;2018;Temperatura máxima (°C);365;363;2;99,45
+Bagdad;2018;Temperatura mínima (°C);365;363;2;99,45
+Bagdad;2018;Velocidad media del viento (m/s);365;363;2;99,45
+Bagdad;2018;Velocidad máxima sostenida del viento (m/s);365;363;2;99,45
+Bagdad;2019;Amplitud térmica (°C);365;364;1;99,73
+Bagdad;2019;Precipitación con cobertura de 24 h (mm);365;300;65;82,19
+Bagdad;2019;Precipitación registrada (mm);365;363;2;99,45
+Bagdad;2019;Presión media al nivel del mar (hPa);365;335;30;91,78
+Bagdad;2019;Punto de rocío medio (°C);365;364;1;99,73
+Bagdad;2019;Temperatura media (°C);365;364;1;99,73
+Bagdad;2019;Temperatura máxima (°C);365;364;1;99,73
+Bagdad;2019;Temperatura mínima (°C);365;364;1;99,73
+Bagdad;2019;Velocidad media del viento (m/s);365;364;1;99,73
+Bagdad;2019;Velocidad máxima sostenida del viento (m/s);365;364;1;99,73
+Bagdad;2020;Amplitud térmica (°C);366;366;0;100,00
+Bagdad;2020;Precipitación con cobertura de 24 h (mm);366;305;61;83,33
+Bagdad;2020;Precipitación registrada (mm);366;366;0;100,00
+Bagdad;2020;Presión media al nivel del mar (hPa);366;358;8;97,81
+Bagdad;2020;Punto de rocío medio (°C);366;366;0;100,00
+Bagdad;2020;Temperatura media (°C);366;366;0;100,00
+Bagdad;2020;Temperatura máxima (°C);366;366;0;100,00
+Bagdad;2020;Temperatura mínima (°C);366;366;0;100,00
+Bagdad;2020;Velocidad media del viento (m/s);366;366;0;100,00
+Bagdad;2020;Velocidad máxima sostenida del viento (m/s);366;366;0;100,00
+Bagdad;2021;Amplitud térmica (°C);365;361;4;98,90
+Bagdad;2021;Precipitación con cobertura de 24 h (mm);365;253;112;69,32
+Bagdad;2021;Precipitación registrada (mm);365;357;8;97,81
+Bagdad;2021;Presión media al nivel del mar (hPa);365;312;53;85,48
+Bagdad;2021;Punto de rocío medio (°C);365;361;4;98,90
+Bagdad;2021;Temperatura media (°C);365;361;4;98,90
+Bagdad;2021;Temperatura máxima (°C);365;361;4;98,90
+Bagdad;2021;Temperatura mínima (°C);365;361;4;98,90
+Bagdad;2021;Velocidad media del viento (m/s);365;361;4;98,90
+Bagdad;2021;Velocidad máxima sostenida del viento (m/s);365;361;4;98,90
+Bagdad;2022;Amplitud térmica (°C);365;365;0;100,00
+Bagdad;2022;Precipitación con cobertura de 24 h (mm);365;283;82;77,53
+Bagdad;2022;Precipitación registrada (mm);365;362;3;99,18
+Bagdad;2022;Presión media al nivel del mar (hPa);365;325;40;89,04
+Bagdad;2022;Punto de rocío medio (°C);365;365;0;100,00
+Bagdad;2022;Temperatura media (°C);365;365;0;100,00
+Bagdad;2022;Temperatura máxima (°C);365;365;0;100,00
+Bagdad;2022;Temperatura mínima (°C);365;365;0;100,00
+Bagdad;2022;Velocidad media del viento (m/s);365;365;0;100,00
+Bagdad;2022;Velocidad máxima sostenida del viento (m/s);365;365;0;100,00
+Bagdad;2023;Amplitud térmica (°C);365;357;8;97,81
+Bagdad;2023;Precipitación con cobertura de 24 h (mm);365;274;91;75,07
+Bagdad;2023;Precipitación registrada (mm);365;353;12;96,71
+Bagdad;2023;Presión media al nivel del mar (hPa);365;321;44;87,95
+Bagdad;2023;Punto de rocío medio (°C);365;357;8;97,81
+Bagdad;2023;Temperatura media (°C);365;357;8;97,81
+Bagdad;2023;Temperatura máxima (°C);365;357;8;97,81
+Bagdad;2023;Temperatura mínima (°C);365;357;8;97,81
+Bagdad;2023;Velocidad media del viento (m/s);365;357;8;97,81
+Bagdad;2023;Velocidad máxima sostenida del viento (m/s);365;357;8;97,81
+Bagdad;2024;Amplitud térmica (°C);366;354;12;96,72
+Bagdad;2024;Precipitación con cobertura de 24 h (mm);366;310;56;84,70
+Bagdad;2024;Precipitación registrada (mm);366;354;12;96,72
+Bagdad;2024;Presión media al nivel del mar (hPa);366;343;23;93,72
+Bagdad;2024;Punto de rocío medio (°C);366;354;12;96,72
+Bagdad;2024;Temperatura media (°C);366;354;12;96,72
+Bagdad;2024;Temperatura máxima (°C);366;354;12;96,72
+Bagdad;2024;Temperatura mínima (°C);366;354;12;96,72
+Bagdad;2024;Velocidad media del viento (m/s);366;354;12;96,72
+Bagdad;2024;Velocidad máxima sostenida del viento (m/s);366;354;12;96,72
+Basora;2011;Amplitud térmica (°C);365;363;2;99,45
+Basora;2011;Precipitación con cobertura de 24 h (mm);365;159;206;43,56
+Basora;2011;Precipitación registrada (mm);365;354;11;96,99
+Basora;2011;Presión media al nivel del mar (hPa);365;277;88;75,89
+Basora;2011;Punto de rocío medio (°C);365;363;2;99,45
+Basora;2011;Temperatura media (°C);365;363;2;99,45
+Basora;2011;Temperatura máxima (°C);365;363;2;99,45
+Basora;2011;Temperatura mínima (°C);365;363;2;99,45
+Basora;2011;Velocidad media del viento (m/s);365;363;2;99,45
+Basora;2011;Velocidad máxima sostenida del viento (m/s);365;363;2;99,45
+Basora;2012;Amplitud térmica (°C);366;363;3;99,18
+Basora;2012;Precipitación con cobertura de 24 h (mm);366;216;150;59,02
+Basora;2012;Precipitación registrada (mm);366;362;4;98,91
+Basora;2012;Presión media al nivel del mar (hPa);366;344;22;93,99
+Basora;2012;Punto de rocío medio (°C);366;363;3;99,18
+Basora;2012;Temperatura media (°C);366;363;3;99,18
+Basora;2012;Temperatura máxima (°C);366;363;3;99,18
+Basora;2012;Temperatura mínima (°C);366;363;3;99,18
+Basora;2012;Velocidad media del viento (m/s);366;363;3;99,18
+Basora;2012;Velocidad máxima sostenida del viento (m/s);366;363;3;99,18
+Basora;2013;Amplitud térmica (°C);365;364;1;99,73
+Basora;2013;Precipitación con cobertura de 24 h (mm);365;137;228;37,53
+Basora;2013;Precipitación registrada (mm);365;352;13;96,44
+Basora;2013;Presión media al nivel del mar (hPa);365;185;180;50,68
+Basora;2013;Punto de rocío medio (°C);365;364;1;99,73
+Basora;2013;Temperatura media (°C);365;364;1;99,73
+Basora;2013;Temperatura máxima (°C);365;364;1;99,73
+Basora;2013;Temperatura mínima (°C);365;364;1;99,73
+Basora;2013;Velocidad media del viento (m/s);365;364;1;99,73
+Basora;2013;Velocidad máxima sostenida del viento (m/s);365;364;1;99,73
+Basora;2014;Amplitud térmica (°C);365;358;7;98,08
+Basora;2014;Precipitación con cobertura de 24 h (mm);365;136;229;37,26
+Basora;2014;Precipitación registrada (mm);365;342;23;93,70
+Basora;2014;Presión media al nivel del mar (hPa);365;178;187;48,77
+Basora;2014;Punto de rocío medio (°C);365;358;7;98,08
+Basora;2014;Temperatura media (°C);365;358;7;98,08
+Basora;2014;Temperatura máxima (°C);365;358;7;98,08
+Basora;2014;Temperatura mínima (°C);365;358;7;98,08
+Basora;2014;Velocidad media del viento (m/s);365;358;7;98,08
+Basora;2014;Velocidad máxima sostenida del viento (m/s);365;356;9;97,53
+Basora;2015;Amplitud térmica (°C);365;354;11;96,99
+Basora;2015;Precipitación con cobertura de 24 h (mm);365;302;63;82,74
+Basora;2015;Precipitación registrada (mm);365;354;11;96,99
+Basora;2015;Presión media al nivel del mar (hPa);365;354;11;96,99
+Basora;2015;Punto de rocío medio (°C);365;354;11;96,99
+Basora;2015;Temperatura media (°C);365;354;11;96,99
+Basora;2015;Temperatura máxima (°C);365;354;11;96,99
+Basora;2015;Temperatura mínima (°C);365;354;11;96,99
+Basora;2015;Velocidad media del viento (m/s);365;354;11;96,99
+Basora;2015;Velocidad máxima sostenida del viento (m/s);365;354;11;96,99
+Basora;2016;Amplitud térmica (°C);366;357;9;97,54
+Basora;2016;Precipitación con cobertura de 24 h (mm);366;285;81;77,87
+Basora;2016;Precipitación registrada (mm);366;355;11;96,99
+Basora;2016;Presión media al nivel del mar (hPa);366;348;18;95,08
+Basora;2016;Punto de rocío medio (°C);366;358;8;97,81
+Basora;2016;Temperatura media (°C);366;358;8;97,81
+Basora;2016;Temperatura máxima (°C);366;358;8;97,81
+Basora;2016;Temperatura mínima (°C);366;357;9;97,54
+Basora;2016;Velocidad media del viento (m/s);366;358;8;97,81
+Basora;2016;Velocidad máxima sostenida del viento (m/s);366;357;9;97,54
+Basora;2017;Amplitud térmica (°C);365;359;6;98,36
+Basora;2017;Precipitación con cobertura de 24 h (mm);365;260;105;71,23
+Basora;2017;Precipitación registrada (mm);365;357;8;97,81
+Basora;2017;Presión media al nivel del mar (hPa);365;348;17;95,34
+Basora;2017;Punto de rocío medio (°C);365;359;6;98,36
+Basora;2017;Temperatura media (°C);365;359;6;98,36
+Basora;2017;Temperatura máxima (°C);365;359;6;98,36
+Basora;2017;Temperatura mínima (°C);365;359;6;98,36
+Basora;2017;Velocidad media del viento (m/s);365;358;7;98,08
+Basora;2017;Velocidad máxima sostenida del viento (m/s);365;358;7;98,08
+Basora;2018;Amplitud térmica (°C);365;350;15;95,89
+Basora;2018;Precipitación con cobertura de 24 h (mm);365;197;168;53,97
+Basora;2018;Precipitación registrada (mm);365;344;21;94,25
+Basora;2018;Presión media al nivel del mar (hPa);365;279;86;76,44
+Basora;2018;Punto de rocío medio (°C);365;350;15;95,89
+Basora;2018;Temperatura media (°C);365;350;15;95,89
+Basora;2018;Temperatura máxima (°C);365;350;15;95,89
+Basora;2018;Temperatura mínima (°C);365;350;15;95,89
+Basora;2018;Velocidad media del viento (m/s);365;350;15;95,89
+Basora;2018;Velocidad máxima sostenida del viento (m/s);365;350;15;95,89
+Basora;2019;Amplitud térmica (°C);365;350;15;95,89
+Basora;2019;Precipitación con cobertura de 24 h (mm);365;284;81;77,81
+Basora;2019;Precipitación registrada (mm);365;348;17;95,34
+Basora;2019;Presión media al nivel del mar (hPa);365;341;24;93,42
+Basora;2019;Punto de rocío medio (°C);365;351;14;96,16
+Basora;2019;Temperatura media (°C);365;351;14;96,16
+Basora;2019;Temperatura máxima (°C);365;351;14;96,16
+Basora;2019;Temperatura mínima (°C);365;350;15;95,89
+Basora;2019;Velocidad media del viento (m/s);365;350;15;95,89
+Basora;2019;Velocidad máxima sostenida del viento (m/s);365;350;15;95,89
+Basora;2020;Amplitud térmica (°C);366;351;15;95,90
+Basora;2020;Precipitación con cobertura de 24 h (mm);366;207;159;56,56
+Basora;2020;Precipitación registrada (mm);366;345;21;94,26
+Basora;2020;Presión media al nivel del mar (hPa);366;275;91;75,14
+Basora;2020;Punto de rocío medio (°C);366;351;15;95,90
+Basora;2020;Temperatura media (°C);366;351;15;95,90
+Basora;2020;Temperatura máxima (°C);366;351;15;95,90
+Basora;2020;Temperatura mínima (°C);366;351;15;95,90
+Basora;2020;Velocidad media del viento (m/s);366;351;15;95,90
+Basora;2020;Velocidad máxima sostenida del viento (m/s);366;349;17;95,36
+Basora;2021;Amplitud térmica (°C);365;348;17;95,34
+Basora;2021;Precipitación con cobertura de 24 h (mm);365;188;177;51,51
+Basora;2021;Precipitación registrada (mm);365;350;15;95,89
+Basora;2021;Presión media al nivel del mar (hPa);365;262;103;71,78
+Basora;2021;Punto de rocío medio (°C);365;350;15;95,89
+Basora;2021;Temperatura media (°C);365;350;15;95,89
+Basora;2021;Temperatura máxima (°C);365;350;15;95,89
+Basora;2021;Temperatura mínima (°C);365;348;17;95,34
+Basora;2021;Velocidad media del viento (m/s);365;350;15;95,89
+Basora;2021;Velocidad máxima sostenida del viento (m/s);365;350;15;95,89
+Basora;2022;Amplitud térmica (°C);365;360;5;98,63
+Basora;2022;Precipitación con cobertura de 24 h (mm);365;230;135;63,01
+Basora;2022;Precipitación registrada (mm);365;356;9;97,53
+Basora;2022;Presión media al nivel del mar (hPa);365;295;70;80,82
+Basora;2022;Punto de rocío medio (°C);365;360;5;98,63
+Basora;2022;Temperatura media (°C);365;360;5;98,63
+Basora;2022;Temperatura máxima (°C);365;360;5;98,63
+Basora;2022;Temperatura mínima (°C);365;360;5;98,63
+Basora;2022;Velocidad media del viento (m/s);365;360;5;98,63
+Basora;2022;Velocidad máxima sostenida del viento (m/s);365;360;5;98,63
+Basora;2023;Amplitud térmica (°C);365;362;3;99,18
+Basora;2023;Precipitación con cobertura de 24 h (mm);365;222;143;60,82
+Basora;2023;Precipitación registrada (mm);365;360;5;98,63
+Basora;2023;Presión media al nivel del mar (hPa);365;297;68;81,37
+Basora;2023;Punto de rocío medio (°C);365;362;3;99,18
+Basora;2023;Temperatura media (°C);365;362;3;99,18
+Basora;2023;Temperatura máxima (°C);365;362;3;99,18
+Basora;2023;Temperatura mínima (°C);365;362;3;99,18
+Basora;2023;Velocidad media del viento (m/s);365;362;3;99,18
+Basora;2023;Velocidad máxima sostenida del viento (m/s);365;361;4;98,90
+Basora;2024;Amplitud térmica (°C);366;352;14;96,17
+Basora;2024;Precipitación con cobertura de 24 h (mm);366;238;128;65,03
+Basora;2024;Precipitación registrada (mm);366;351;15;95,90
+Basora;2024;Presión media al nivel del mar (hPa);366;293;73;80,05
+Basora;2024;Punto de rocío medio (°C);366;352;14;96,17
+Basora;2024;Temperatura media (°C);366;352;14;96,17
+Basora;2024;Temperatura máxima (°C);366;352;14;96,17
+Basora;2024;Temperatura mínima (°C);366;352;14;96,17
+Basora;2024;Velocidad media del viento (m/s);366;352;14;96,17
+Basora;2024;Velocidad máxima sostenida del viento (m/s);366;351;15;95,90
