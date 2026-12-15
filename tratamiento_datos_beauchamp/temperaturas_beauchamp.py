@@ -3,6 +3,11 @@ import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 import matplotlib.dates as mdates
+import sys
+
+# Localiza el módulo común al ejecutar desde la subcarpeta.
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from estilo_graficas import aplicar_estilo
 
 
 # ============================================================
@@ -342,7 +347,7 @@ def representar_temperaturas(df):
     RESULTADOS.mkdir(exist_ok=True)
 
     fig, ax = plt.subplots(
-        figsize=(14, 6),
+        figsize=(11, 4.7),
         layout="constrained"
     )
 
@@ -383,19 +388,16 @@ def representar_temperaturas(df):
     # Título y etiquetas
     ax.set_title(
         "Evolución temporal de la temperatura registrada (1782–1784)",
-        fontsize=17,
         pad=16,
         weight="bold"
     )
 
-    ax.set_xlabel("Fecha de observación", fontsize=12)
-    ax.set_ylabel("Temperatura (°C)", fontsize=12)
+    ax.set_xlabel("Fecha de observación")
+    ax.set_ylabel("Temperatura (°C)")
 
-    # Cuadrícula y estética
+    # Leyenda
     ax.set_axisbelow(True)
-    ax.grid(color="#e0e6ea")
 
-    ax.spines[["top", "right"]].set_visible(False)
 
     ax.legend(
         frameon=False,
@@ -414,7 +416,6 @@ def representar_temperaturas(df):
 
     print(f"\nGráfica guardada en:\n{archivo_grafica}")
 
-    plt.show()
 
 # ============================================================
 # REPRESENTACIÓN GRÁFICA DE PRESIONES
@@ -427,7 +428,7 @@ def representar_presiones(df):
     RESULTADOS.mkdir(exist_ok=True)
 
     fig, ax = plt.subplots(
-        figsize=(14, 6),
+        figsize=(11, 4.7),
         layout="constrained"
     )
 
@@ -519,27 +520,22 @@ def representar_presiones(df):
     ax.set_title(
         "Evolución temporal de la presión atmosférica "
         "reducida al nivel del mar (1782–1784)",
-        fontsize=17,
         pad=16,
         weight="bold"
     )
 
     ax.set_xlabel(
         "Fecha de observación",
-        fontsize=12
     )
 
     ax.set_ylabel(
         "Presión atmosférica (hPa)",
-        fontsize=12
     )
 
-    # Cuadrícula y estética
+    # Leyenda
 
     ax.set_axisbelow(True)
-    ax.grid(color="#e0e6ea")
 
-    ax.spines[["top", "right"]].set_visible(False)
 
     ax.legend(
         frameon=False,
@@ -564,6 +560,7 @@ def representar_presiones(df):
 # ============================================================
 
 def main():
+    aplicar_estilo()
 
     print("=" * 65)
     print("TRATAMIENTO DE DATOS HISTÓRICOS DE BEAUCHAMP")
@@ -586,6 +583,7 @@ def main():
     representar_temperaturas(df)
 
     representar_presiones(df)
+    plt.show()
 
     print("\nProceso finalizado correctamente.")
 
