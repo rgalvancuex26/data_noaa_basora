@@ -416,6 +416,148 @@ def representar_temperaturas(df):
 
     plt.show()
 
+# ============================================================
+# REPRESENTACIÓN GRÁFICA DE PRESIONES
+# ============================================================
+
+def representar_presiones(df):
+
+    print("\nGenerando gráfica de presiones...")
+
+    RESULTADOS.mkdir(exist_ok=True)
+
+    fig, ax = plt.subplots(
+        figsize=(14, 6),
+        layout="constrained"
+    )
+
+    colores = {
+        "Bagdad": "#12629c",
+        "Basora": "#cf5014"
+    }
+
+    presion = "Presión al nivel del mar (hPa)"
+
+    # Representación de las observaciones
+
+    for ciudad, color in colores.items():
+
+        serie = df[
+            df["Localidad"] == ciudad
+        ].dropna(subset=[presion])
+
+        ax.scatter(
+            serie["Fecha"],
+            serie[presion],
+            s=15,
+            color=color,
+            alpha=0.75,
+            linewidths=0,
+            label=f"{ciudad} ({len(serie)})"
+        )
+
+    # Identificación de las dos anomalías pendientes de revisión
+
+    revisar = df[
+        (df["Localidad"] == "Bagdad") &
+        (
+            (
+                (df["Fecha"] == "1783-07-07") &
+                (df["Barómetro (pulgadas)"] == 29)
+            )
+            |
+            (
+                (df["Fecha"] == "1783-10-26") &
+                (df["Barómetro (pulgadas)"] == 27)
+            )
+        )
+    ].dropna(subset=[presion])
+
+    ax.scatter(
+        revisar["Fecha"],
+        revisar[presion],
+        s=90,
+        facecolors="none",
+        edgecolors="#a32046",
+        label="Pendiente de revisión"
+    )
+
+    for fecha, valor in zip(
+        revisar["Fecha"], revisar[presion]
+    ):
+
+        texto = (
+            f"{fecha.day} {MESES[fecha.month-1][:3]} "
+            f"{fecha.year} · {valor:.2f} hPa"
+        )
+
+        ax.annotate(
+            texto.replace(".", ","),
+            (fecha, valor),
+            xytext=(10, 0),
+            textcoords="offset points",
+            va="center",
+            color="#a32046"
+        )
+
+    # Formato del eje temporal
+
+    def etiqueta(x, posicion):
+
+        fecha = mdates.num2date(x)
+
+        return f"{MESES[fecha.month - 1][:3]}\n{fecha.year}"
+
+    ax.xaxis.set_major_locator(
+        mdates.MonthLocator()
+    )
+
+    ax.xaxis.set_major_formatter(etiqueta)
+
+    # Título y etiquetas
+
+    ax.set_title(
+        "Evolución temporal de la presión atmosférica "
+        "reducida al nivel del mar (1782–1784)",
+        fontsize=17,
+        pad=16,
+        weight="bold"
+    )
+
+    ax.set_xlabel(
+        "Fecha de observación",
+        fontsize=12
+    )
+
+    ax.set_ylabel(
+        "Presión atmosférica (hPa)",
+        fontsize=12
+    )
+
+    # Cuadrícula y estética
+
+    ax.set_axisbelow(True)
+    ax.grid(color="#e0e6ea")
+
+    ax.spines[["top", "right"]].set_visible(False)
+
+    ax.legend(
+        frameon=False,
+        loc="upper left"
+    )
+
+    # Guardar gráfica
+
+    archivo_grafica = RESULTADOS / "presiones_beauchamp.png"
+
+    fig.savefig(
+        archivo_grafica,
+        dpi=300,
+        bbox_inches="tight"
+    )
+
+    print(f"\nGráfica guardada en:\n{archivo_grafica}")
+
 
 # ============================================================
 # PROGRAMA PRINCIPAL
@@ -442,6 +584,8 @@ def main():
     guardar_datos(df)
 
     representar_temperaturas(df)
+
+    representar_presiones(df)
 
     print("\nProceso finalizado correctamente.")
 
