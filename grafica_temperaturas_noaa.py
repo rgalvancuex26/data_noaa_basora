@@ -1,3 +1,4 @@
+PERIODO = {"Bagdad": "1955–2025", "Basora": "1949–2025"}
 from pathlib import Path
 import matplotlib.pyplot as plt
 import pandas as pd
@@ -9,7 +10,7 @@ MESES = "Ene Feb Mar Abr May Jun Jul Ago Sep Oct Nov Dic".split()
 T = ["Temperatura " + x + " (°C)" for x in ("media", "máxima", "mínima")]
 
 def calcular(ciudad):
-    ruta = BASE / "datos_procesados" / f"{ciudad}_2011_2024_limpio.csv"
+    ruta = BASE / "datos_procesados" / f"{ciudad}_completo_limpio.csv"
     d = pd.read_csv(ruta, sep=";", decimal=",", encoding="utf-8-sig")
     d = d.dropna(subset=T).copy()
     d = d.loc[~((d.Mes == 2) & (d.Día == 29))].copy()
@@ -33,7 +34,7 @@ def main():
         ax.plot(x, baja, color="#555555", lw=.85, label="Mínima media")
         ax.fill_between(x, baja, alta, color="#eaf0f3", label="Amplitud térmica",zorder=0)
         ax.set_title(f"({letra})  {ciudad}", loc="left")
-        ax.set_title("NOAA   ·   2011–2024", loc="right")
+        ax.set_title(f"NOAA   ·   {PERIODO[ciudad]}", loc="right")
         ax.set_ylabel("Temperatura (°C)")
         ax.set_xticks(pd.date_range("2001-01-01",periods=12,freq="MS")+pd.Timedelta(days=14),MESES)
         ax.set(xlim=(x[0],x[-1]),ylim=(0,55),yticks=range(0,56,5))

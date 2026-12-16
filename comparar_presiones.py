@@ -1,3 +1,4 @@
+PERIODO = {"Bagdad": "1955–2025", "Basora": "1949–2025"}
 from pathlib import Path
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -57,7 +58,7 @@ def leer_noaa(ciudad):
 
     archivo = (
         DATOS_NOAA
-        / f"{ciudad}_2011_2024_limpio.csv"
+        / f"{ciudad}_completo_limpio.csv"
     )
 
     print(f"\nLeyendo presiones NOAA de {ciudad}...")
@@ -215,7 +216,7 @@ def mostrar_resumen(ciudad, noaa, historicos):
     print(f"PRESIONES ATMOSFÉRICAS - {ciudad.upper()}")
     print("=" * 65)
 
-    print("\nNOAA (2011-2024)")
+    print(f"\nNOAA ({PERIODO[ciudad]})")
     print("Ciclo diario multianual")
 
     print(
@@ -262,14 +263,14 @@ def mostrar_resumen(ciudad, noaa, historicos):
 # EJE VERTICAL IZQUIERDO
 # ============================================================
 
-def representar_noaa(ax, noaa):
+def representar_noaa(ax, noaa, ciudad):
 
     linea, = ax.plot(
         noaa["Fecha gráfica"],
         noaa["Presión media"],
         color=COLOR_NOAA,
         linewidth=1.5,
-        label="NOAA (2011–2024)",
+        label=f"NOAA ({PERIODO[ciudad]})",
         zorder=3
     )
 
@@ -428,7 +429,7 @@ def representar_comparacion(tablas_noaa, historicos):
 
         linea = representar_noaa(
             ax1,
-            noaa
+            noaa, ciudad
         )
 
         # Representación de Beauchamp

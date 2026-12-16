@@ -1,3 +1,4 @@
+PERIODO = {"Bagdad": "1955–2025", "Basora": "1949–2025"}
 from pathlib import Path
 import pandas as pd
 import matplotlib.pyplot as plt
@@ -258,7 +259,7 @@ def configurar_ejes(ax, ciudad, letra):
     )
 
     ax.set_title(
-        "NOAA 2011–2024",
+        f"NOAA {PERIODO[ciudad]}",
         loc="right"
     )
 

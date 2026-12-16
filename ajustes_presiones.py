@@ -1,3 +1,4 @@
+PERIODO = {"Bagdad": "1955–2025", "Basora": "1949–2025"}
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -89,7 +90,7 @@ def calcular_noaa(ciudad):
 
     archivo = (
         DATOS_NOAA
-        / f"{ciudad}_2011_2024_limpio.csv"
+        / f"{ciudad}_completo_limpio.csv"
     )
 
     df = pd.read_csv(
@@ -236,7 +237,7 @@ def representar_temporal(
         noaa[P_NOAA],
         color="black",
         linewidth=1.3,
-        label="NOAA (2011–2024)"
+        label=f"NOAA ({PERIODO[ciudad]})"
     )
 
     # Observaciones individuales de Beauchamp
@@ -268,7 +269,7 @@ def representar_temporal(
     # Etiquetas de los ejes
 
     ax1.set_ylabel(
-        "NOAA 2011–2024 (hPa)"
+        f"NOAA {PERIODO[ciudad]} (hPa)"
     )
 
     ax2.set_ylabel(

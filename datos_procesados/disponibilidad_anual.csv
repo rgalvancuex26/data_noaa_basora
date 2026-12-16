@@ -1,4 +1,564 @@
 ﻿Ciudad;Año;Variable;Días esperados;Días válidos;Días sin dato;Cobertura (%)
+Bagdad;1955;Amplitud térmica (°C);365;365;0;100,00
+Bagdad;1955;Precipitación con cobertura de 24 h (mm);365;365;0;100,00
+Bagdad;1955;Precipitación registrada (mm);365;365;0;100,00
+Bagdad;1955;Presión media al nivel del mar (hPa);365;365;0;100,00
+Bagdad;1955;Punto de rocío medio (°C);365;365;0;100,00
+Bagdad;1955;Temperatura media (°C);365;365;0;100,00
+Bagdad;1955;Temperatura máxima (°C);365;365;0;100,00
+Bagdad;1955;Temperatura mínima (°C);365;365;0;100,00
+Bagdad;1955;Velocidad media del viento (m/s);365;365;0;100,00
+Bagdad;1955;Velocidad máxima sostenida del viento (m/s);365;365;0;100,00
+Bagdad;1956;Amplitud térmica (°C);366;0;366;0,00
+Bagdad;1956;Precipitación con cobertura de 24 h (mm);366;0;366;0,00
+Bagdad;1956;Precipitación registrada (mm);366;0;366;0,00
+Bagdad;1956;Presión media al nivel del mar (hPa);366;0;366;0,00
+Bagdad;1956;Punto de rocío medio (°C);366;0;366;0,00
+Bagdad;1956;Temperatura media (°C);366;0;366;0,00
+Bagdad;1956;Temperatura máxima (°C);366;0;366;0,00
+Bagdad;1956;Temperatura mínima (°C);366;0;366;0,00
+Bagdad;1956;Velocidad media del viento (m/s);366;0;366;0,00
+Bagdad;1956;Velocidad máxima sostenida del viento (m/s);366;0;366;0,00
+Bagdad;1957;Amplitud térmica (°C);365;184;181;50,41
+Bagdad;1957;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;1957;Precipitación registrada (mm);365;184;181;50,41
+Bagdad;1957;Presión media al nivel del mar (hPa);365;184;181;50,41
+Bagdad;1957;Punto de rocío medio (°C);365;184;181;50,41
+Bagdad;1957;Temperatura media (°C);365;184;181;50,41
+Bagdad;1957;Temperatura máxima (°C);365;184;181;50,41
+Bagdad;1957;Temperatura mínima (°C);365;184;181;50,41
+Bagdad;1957;Velocidad media del viento (m/s);365;184;181;50,41
+Bagdad;1957;Velocidad máxima sostenida del viento (m/s);365;184;181;50,41
+Bagdad;1958;Amplitud térmica (°C);365;363;2;99,45
+Bagdad;1958;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;1958;Precipitación registrada (mm);365;363;2;99,45
+Bagdad;1958;Presión media al nivel del mar (hPa);365;363;2;99,45
+Bagdad;1958;Punto de rocío medio (°C);365;363;2;99,45
+Bagdad;1958;Temperatura media (°C);365;363;2;99,45
+Bagdad;1958;Temperatura máxima (°C);365;363;2;99,45
+Bagdad;1958;Temperatura mínima (°C);365;363;2;99,45
+Bagdad;1958;Velocidad media del viento (m/s);365;363;2;99,45
+Bagdad;1958;Velocidad máxima sostenida del viento (m/s);365;361;4;98,90
+Bagdad;1959;Amplitud térmica (°C);365;0;365;0,00
+Bagdad;1959;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;1959;Precipitación registrada (mm);365;0;365;0,00
+Bagdad;1959;Presión media al nivel del mar (hPa);365;0;365;0,00
+Bagdad;1959;Punto de rocío medio (°C);365;0;365;0,00
+Bagdad;1959;Temperatura media (°C);365;0;365;0,00
+Bagdad;1959;Temperatura máxima (°C);365;0;365;0,00
+Bagdad;1959;Temperatura mínima (°C);365;0;365;0,00
+Bagdad;1959;Velocidad media del viento (m/s);365;0;365;0,00
+Bagdad;1959;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Bagdad;1960;Amplitud térmica (°C);366;0;366;0,00
+Bagdad;1960;Precipitación con cobertura de 24 h (mm);366;0;366;0,00
+Bagdad;1960;Precipitación registrada (mm);366;0;366;0,00
+Bagdad;1960;Presión media al nivel del mar (hPa);366;0;366;0,00
+Bagdad;1960;Punto de rocío medio (°C);366;0;366;0,00
+Bagdad;1960;Temperatura media (°C);366;0;366;0,00
+Bagdad;1960;Temperatura máxima (°C);366;0;366;0,00
+Bagdad;1960;Temperatura mínima (°C);366;0;366;0,00
+Bagdad;1960;Velocidad media del viento (m/s);366;0;366;0,00
+Bagdad;1960;Velocidad máxima sostenida del viento (m/s);366;0;366;0,00
+Bagdad;1961;Amplitud térmica (°C);365;0;365;0,00
+Bagdad;1961;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;1961;Precipitación registrada (mm);365;0;365;0,00
+Bagdad;1961;Presión media al nivel del mar (hPa);365;0;365;0,00
+Bagdad;1961;Punto de rocío medio (°C);365;0;365;0,00
+Bagdad;1961;Temperatura media (°C);365;0;365;0,00
+Bagdad;1961;Temperatura máxima (°C);365;0;365;0,00
+Bagdad;1961;Temperatura mínima (°C);365;0;365;0,00
+Bagdad;1961;Velocidad media del viento (m/s);365;0;365;0,00
+Bagdad;1961;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Bagdad;1962;Amplitud térmica (°C);365;0;365;0,00
+Bagdad;1962;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;1962;Precipitación registrada (mm);365;0;365;0,00
+Bagdad;1962;Presión media al nivel del mar (hPa);365;0;365;0,00
+Bagdad;1962;Punto de rocío medio (°C);365;0;365;0,00
+Bagdad;1962;Temperatura media (°C);365;0;365;0,00
+Bagdad;1962;Temperatura máxima (°C);365;0;365;0,00
+Bagdad;1962;Temperatura mínima (°C);365;0;365;0,00
+Bagdad;1962;Velocidad media del viento (m/s);365;0;365;0,00
+Bagdad;1962;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Bagdad;1963;Amplitud térmica (°C);365;300;65;82,19
+Bagdad;1963;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;1963;Precipitación registrada (mm);365;300;65;82,19
+Bagdad;1963;Presión media al nivel del mar (hPa);365;300;65;82,19
+Bagdad;1963;Punto de rocío medio (°C);365;300;65;82,19
+Bagdad;1963;Temperatura media (°C);365;300;65;82,19
+Bagdad;1963;Temperatura máxima (°C);365;300;65;82,19
+Bagdad;1963;Temperatura mínima (°C);365;300;65;82,19
+Bagdad;1963;Velocidad media del viento (m/s);365;300;65;82,19
+Bagdad;1963;Velocidad máxima sostenida del viento (m/s);365;295;70;80,82
+Bagdad;1964;Amplitud térmica (°C);366;352;14;96,17
+Bagdad;1964;Precipitación con cobertura de 24 h (mm);366;0;366;0,00
+Bagdad;1964;Precipitación registrada (mm);366;352;14;96,17
+Bagdad;1964;Presión media al nivel del mar (hPa);366;352;14;96,17
+Bagdad;1964;Punto de rocío medio (°C);366;352;14;96,17
+Bagdad;1964;Temperatura media (°C);366;352;14;96,17
+Bagdad;1964;Temperatura máxima (°C);366;352;14;96,17
+Bagdad;1964;Temperatura mínima (°C);366;352;14;96,17
+Bagdad;1964;Velocidad media del viento (m/s);366;352;14;96,17
+Bagdad;1964;Velocidad máxima sostenida del viento (m/s);366;345;21;94,26
+Bagdad;1965;Amplitud térmica (°C);365;303;62;83,01
+Bagdad;1965;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;1965;Precipitación registrada (mm);365;303;62;83,01
+Bagdad;1965;Presión media al nivel del mar (hPa);365;302;63;82,74
+Bagdad;1965;Punto de rocío medio (°C);365;303;62;83,01
+Bagdad;1965;Temperatura media (°C);365;303;62;83,01
+Bagdad;1965;Temperatura máxima (°C);365;303;62;83,01
+Bagdad;1965;Temperatura mínima (°C);365;303;62;83,01
+Bagdad;1965;Velocidad media del viento (m/s);365;303;62;83,01
+Bagdad;1965;Velocidad máxima sostenida del viento (m/s);365;301;64;82,47
+Bagdad;1966;Amplitud térmica (°C);365;362;3;99,18
+Bagdad;1966;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;1966;Precipitación registrada (mm);365;362;3;99,18
+Bagdad;1966;Presión media al nivel del mar (hPa);365;362;3;99,18
+Bagdad;1966;Punto de rocío medio (°C);365;362;3;99,18
+Bagdad;1966;Temperatura media (°C);365;362;3;99,18
+Bagdad;1966;Temperatura máxima (°C);365;362;3;99,18
+Bagdad;1966;Temperatura mínima (°C);365;362;3;99,18
+Bagdad;1966;Velocidad media del viento (m/s);365;362;3;99,18
+Bagdad;1966;Velocidad máxima sostenida del viento (m/s);365;361;4;98,90
+Bagdad;1967;Amplitud térmica (°C);365;352;13;96,44
+Bagdad;1967;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;1967;Precipitación registrada (mm);365;352;13;96,44
+Bagdad;1967;Presión media al nivel del mar (hPa);365;352;13;96,44
+Bagdad;1967;Punto de rocío medio (°C);365;352;13;96,44
+Bagdad;1967;Temperatura media (°C);365;352;13;96,44
+Bagdad;1967;Temperatura máxima (°C);365;352;13;96,44
+Bagdad;1967;Temperatura mínima (°C);365;352;13;96,44
+Bagdad;1967;Velocidad media del viento (m/s);365;352;13;96,44
+Bagdad;1967;Velocidad máxima sostenida del viento (m/s);365;352;13;96,44
+Bagdad;1968;Amplitud térmica (°C);366;364;2;99,45
+Bagdad;1968;Precipitación con cobertura de 24 h (mm);366;0;366;0,00
+Bagdad;1968;Precipitación registrada (mm);366;364;2;99,45
+Bagdad;1968;Presión media al nivel del mar (hPa);366;364;2;99,45
+Bagdad;1968;Punto de rocío medio (°C);366;364;2;99,45
+Bagdad;1968;Temperatura media (°C);366;364;2;99,45
+Bagdad;1968;Temperatura máxima (°C);366;364;2;99,45
+Bagdad;1968;Temperatura mínima (°C);366;364;2;99,45
+Bagdad;1968;Velocidad media del viento (m/s);366;364;2;99,45
+Bagdad;1968;Velocidad máxima sostenida del viento (m/s);366;363;3;99,18
+Bagdad;1969;Amplitud térmica (°C);365;0;365;0,00
+Bagdad;1969;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;1969;Precipitación registrada (mm);365;0;365;0,00
+Bagdad;1969;Presión media al nivel del mar (hPa);365;0;365;0,00
+Bagdad;1969;Punto de rocío medio (°C);365;0;365;0,00
+Bagdad;1969;Temperatura media (°C);365;0;365;0,00
+Bagdad;1969;Temperatura máxima (°C);365;0;365;0,00
+Bagdad;1969;Temperatura mínima (°C);365;0;365;0,00
+Bagdad;1969;Velocidad media del viento (m/s);365;0;365;0,00
+Bagdad;1969;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Bagdad;1970;Amplitud térmica (°C);365;0;365;0,00
+Bagdad;1970;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;1970;Precipitación registrada (mm);365;0;365;0,00
+Bagdad;1970;Presión media al nivel del mar (hPa);365;0;365;0,00
+Bagdad;1970;Punto de rocío medio (°C);365;0;365;0,00
+Bagdad;1970;Temperatura media (°C);365;0;365;0,00
+Bagdad;1970;Temperatura máxima (°C);365;0;365;0,00
+Bagdad;1970;Temperatura mínima (°C);365;0;365;0,00
+Bagdad;1970;Velocidad media del viento (m/s);365;0;365;0,00
+Bagdad;1970;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Bagdad;1971;Amplitud térmica (°C);365;0;365;0,00
+Bagdad;1971;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;1971;Precipitación registrada (mm);365;0;365;0,00
+Bagdad;1971;Presión media al nivel del mar (hPa);365;0;365;0,00
+Bagdad;1971;Punto de rocío medio (°C);365;0;365;0,00
+Bagdad;1971;Temperatura media (°C);365;0;365;0,00
+Bagdad;1971;Temperatura máxima (°C);365;0;365;0,00
+Bagdad;1971;Temperatura mínima (°C);365;0;365;0,00
+Bagdad;1971;Velocidad media del viento (m/s);365;0;365;0,00
+Bagdad;1971;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Bagdad;1972;Amplitud térmica (°C);366;0;366;0,00
+Bagdad;1972;Precipitación con cobertura de 24 h (mm);366;0;366;0,00
+Bagdad;1972;Precipitación registrada (mm);366;0;366;0,00
+Bagdad;1972;Presión media al nivel del mar (hPa);366;0;366;0,00
+Bagdad;1972;Punto de rocío medio (°C);366;0;366;0,00
+Bagdad;1972;Temperatura media (°C);366;0;366;0,00
+Bagdad;1972;Temperatura máxima (°C);366;0;366;0,00
+Bagdad;1972;Temperatura mínima (°C);366;0;366;0,00
+Bagdad;1972;Velocidad media del viento (m/s);366;0;366;0,00
+Bagdad;1972;Velocidad máxima sostenida del viento (m/s);366;0;366;0,00
+Bagdad;1973;Amplitud térmica (°C);365;353;12;96,71
+Bagdad;1973;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;1973;Precipitación registrada (mm);365;353;12;96,71
+Bagdad;1973;Presión media al nivel del mar (hPa);365;352;13;96,44
+Bagdad;1973;Punto de rocío medio (°C);365;353;12;96,71
+Bagdad;1973;Temperatura media (°C);365;353;12;96,71
+Bagdad;1973;Temperatura máxima (°C);365;353;12;96,71
+Bagdad;1973;Temperatura mínima (°C);365;353;12;96,71
+Bagdad;1973;Velocidad media del viento (m/s);365;353;12;96,71
+Bagdad;1973;Velocidad máxima sostenida del viento (m/s);365;351;14;96,16
+Bagdad;1974;Amplitud térmica (°C);365;365;0;100,00
+Bagdad;1974;Precipitación con cobertura de 24 h (mm);365;6;359;1,64
+Bagdad;1974;Precipitación registrada (mm);365;365;0;100,00
+Bagdad;1974;Presión media al nivel del mar (hPa);365;365;0;100,00
+Bagdad;1974;Punto de rocío medio (°C);365;365;0;100,00
+Bagdad;1974;Temperatura media (°C);365;365;0;100,00
+Bagdad;1974;Temperatura máxima (°C);365;365;0;100,00
+Bagdad;1974;Temperatura mínima (°C);365;365;0;100,00
+Bagdad;1974;Velocidad media del viento (m/s);365;365;0;100,00
+Bagdad;1974;Velocidad máxima sostenida del viento (m/s);365;365;0;100,00
+Bagdad;1975;Amplitud térmica (°C);365;361;4;98,90
+Bagdad;1975;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;1975;Precipitación registrada (mm);365;362;3;99,18
+Bagdad;1975;Presión media al nivel del mar (hPa);365;351;14;96,16
+Bagdad;1975;Punto de rocío medio (°C);365;361;4;98,90
+Bagdad;1975;Temperatura media (°C);365;362;3;99,18
+Bagdad;1975;Temperatura máxima (°C);365;362;3;99,18
+Bagdad;1975;Temperatura mínima (°C);365;361;4;98,90
+Bagdad;1975;Velocidad media del viento (m/s);365;361;4;98,90
+Bagdad;1975;Velocidad máxima sostenida del viento (m/s);365;361;4;98,90
+Bagdad;1976;Amplitud térmica (°C);366;363;3;99,18
+Bagdad;1976;Precipitación con cobertura de 24 h (mm);366;5;361;1,37
+Bagdad;1976;Precipitación registrada (mm);366;363;3;99,18
+Bagdad;1976;Presión media al nivel del mar (hPa);366;327;39;89,34
+Bagdad;1976;Punto de rocío medio (°C);366;363;3;99,18
+Bagdad;1976;Temperatura media (°C);366;363;3;99,18
+Bagdad;1976;Temperatura máxima (°C);366;363;3;99,18
+Bagdad;1976;Temperatura mínima (°C);366;363;3;99,18
+Bagdad;1976;Velocidad media del viento (m/s);366;361;5;98,63
+Bagdad;1976;Velocidad máxima sostenida del viento (m/s);366;361;5;98,63
+Bagdad;1977;Amplitud térmica (°C);365;365;0;100,00
+Bagdad;1977;Precipitación con cobertura de 24 h (mm);365;1;364;0,27
+Bagdad;1977;Precipitación registrada (mm);365;365;0;100,00
+Bagdad;1977;Presión media al nivel del mar (hPa);365;313;52;85,75
+Bagdad;1977;Punto de rocío medio (°C);365;365;0;100,00
+Bagdad;1977;Temperatura media (°C);365;365;0;100,00
+Bagdad;1977;Temperatura máxima (°C);365;365;0;100,00
+Bagdad;1977;Temperatura mínima (°C);365;365;0;100,00
+Bagdad;1977;Velocidad media del viento (m/s);365;365;0;100,00
+Bagdad;1977;Velocidad máxima sostenida del viento (m/s);365;365;0;100,00
+Bagdad;1978;Amplitud térmica (°C);365;365;0;100,00
+Bagdad;1978;Precipitación con cobertura de 24 h (mm);365;2;363;0,55
+Bagdad;1978;Precipitación registrada (mm);365;365;0;100,00
+Bagdad;1978;Presión media al nivel del mar (hPa);365;346;19;94,79
+Bagdad;1978;Punto de rocío medio (°C);365;365;0;100,00
+Bagdad;1978;Temperatura media (°C);365;365;0;100,00
+Bagdad;1978;Temperatura máxima (°C);365;365;0;100,00
+Bagdad;1978;Temperatura mínima (°C);365;365;0;100,00
+Bagdad;1978;Velocidad media del viento (m/s);365;365;0;100,00
+Bagdad;1978;Velocidad máxima sostenida del viento (m/s);365;361;4;98,90
+Bagdad;1979;Amplitud térmica (°C);365;365;0;100,00
+Bagdad;1979;Precipitación con cobertura de 24 h (mm);365;4;361;1,10
+Bagdad;1979;Precipitación registrada (mm);365;346;19;94,79
+Bagdad;1979;Presión media al nivel del mar (hPa);365;363;2;99,45
+Bagdad;1979;Punto de rocío medio (°C);365;365;0;100,00
+Bagdad;1979;Temperatura media (°C);365;365;0;100,00
+Bagdad;1979;Temperatura máxima (°C);365;365;0;100,00
+Bagdad;1979;Temperatura mínima (°C);365;365;0;100,00
+Bagdad;1979;Velocidad media del viento (m/s);365;365;0;100,00
+Bagdad;1979;Velocidad máxima sostenida del viento (m/s);365;363;2;99,45
+Bagdad;1980;Amplitud térmica (°C);366;265;101;72,40
+Bagdad;1980;Precipitación con cobertura de 24 h (mm);366;1;365;0,27
+Bagdad;1980;Precipitación registrada (mm);366;227;139;62,02
+Bagdad;1980;Presión media al nivel del mar (hPa);366;266;100;72,68
+Bagdad;1980;Punto de rocío medio (°C);366;266;100;72,68
+Bagdad;1980;Temperatura media (°C);366;266;100;72,68
+Bagdad;1980;Temperatura máxima (°C);366;266;100;72,68
+Bagdad;1980;Temperatura mínima (°C);366;265;101;72,40
+Bagdad;1980;Velocidad media del viento (m/s);366;266;100;72,68
+Bagdad;1980;Velocidad máxima sostenida del viento (m/s);366;266;100;72,68
+Bagdad;1981;Amplitud térmica (°C);365;0;365;0,00
+Bagdad;1981;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;1981;Precipitación registrada (mm);365;0;365;0,00
+Bagdad;1981;Presión media al nivel del mar (hPa);365;0;365;0,00
+Bagdad;1981;Punto de rocío medio (°C);365;0;365;0,00
+Bagdad;1981;Temperatura media (°C);365;0;365;0,00
+Bagdad;1981;Temperatura máxima (°C);365;0;365;0,00
+Bagdad;1981;Temperatura mínima (°C);365;0;365;0,00
+Bagdad;1981;Velocidad media del viento (m/s);365;0;365;0,00
+Bagdad;1981;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Bagdad;1982;Amplitud térmica (°C);365;0;365;0,00
+Bagdad;1982;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;1982;Precipitación registrada (mm);365;0;365;0,00
+Bagdad;1982;Presión media al nivel del mar (hPa);365;0;365;0,00
+Bagdad;1982;Punto de rocío medio (°C);365;0;365;0,00
+Bagdad;1982;Temperatura media (°C);365;0;365;0,00
+Bagdad;1982;Temperatura máxima (°C);365;0;365;0,00
+Bagdad;1982;Temperatura mínima (°C);365;0;365;0,00
+Bagdad;1982;Velocidad media del viento (m/s);365;0;365;0,00
+Bagdad;1982;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Bagdad;1983;Amplitud térmica (°C);365;0;365;0,00
+Bagdad;1983;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;1983;Precipitación registrada (mm);365;0;365;0,00
+Bagdad;1983;Presión media al nivel del mar (hPa);365;0;365;0,00
+Bagdad;1983;Punto de rocío medio (°C);365;0;365;0,00
+Bagdad;1983;Temperatura media (°C);365;0;365;0,00
+Bagdad;1983;Temperatura máxima (°C);365;0;365;0,00
+Bagdad;1983;Temperatura mínima (°C);365;0;365;0,00
+Bagdad;1983;Velocidad media del viento (m/s);365;0;365;0,00
+Bagdad;1983;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Bagdad;1984;Amplitud térmica (°C);366;0;366;0,00
+Bagdad;1984;Precipitación con cobertura de 24 h (mm);366;0;366;0,00
+Bagdad;1984;Precipitación registrada (mm);366;0;366;0,00
+Bagdad;1984;Presión media al nivel del mar (hPa);366;0;366;0,00
+Bagdad;1984;Punto de rocío medio (°C);366;0;366;0,00
+Bagdad;1984;Temperatura media (°C);366;0;366;0,00
+Bagdad;1984;Temperatura máxima (°C);366;0;366;0,00
+Bagdad;1984;Temperatura mínima (°C);366;0;366;0,00
+Bagdad;1984;Velocidad media del viento (m/s);366;0;366;0,00
+Bagdad;1984;Velocidad máxima sostenida del viento (m/s);366;0;366;0,00
+Bagdad;1985;Amplitud térmica (°C);365;0;365;0,00
+Bagdad;1985;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;1985;Precipitación registrada (mm);365;0;365;0,00
+Bagdad;1985;Presión media al nivel del mar (hPa);365;0;365;0,00
+Bagdad;1985;Punto de rocío medio (°C);365;0;365;0,00
+Bagdad;1985;Temperatura media (°C);365;0;365;0,00
+Bagdad;1985;Temperatura máxima (°C);365;0;365;0,00
+Bagdad;1985;Temperatura mínima (°C);365;0;365;0,00
+Bagdad;1985;Velocidad media del viento (m/s);365;0;365;0,00
+Bagdad;1985;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Bagdad;1986;Amplitud térmica (°C);365;0;365;0,00
+Bagdad;1986;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;1986;Precipitación registrada (mm);365;0;365;0,00
+Bagdad;1986;Presión media al nivel del mar (hPa);365;0;365;0,00
+Bagdad;1986;Punto de rocío medio (°C);365;0;365;0,00
+Bagdad;1986;Temperatura media (°C);365;0;365;0,00
+Bagdad;1986;Temperatura máxima (°C);365;0;365;0,00
+Bagdad;1986;Temperatura mínima (°C);365;0;365;0,00
+Bagdad;1986;Velocidad media del viento (m/s);365;0;365;0,00
+Bagdad;1986;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Bagdad;1987;Amplitud térmica (°C);365;0;365;0,00
+Bagdad;1987;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;1987;Precipitación registrada (mm);365;0;365;0,00
+Bagdad;1987;Presión media al nivel del mar (hPa);365;0;365;0,00
+Bagdad;1987;Punto de rocío medio (°C);365;0;365;0,00
+Bagdad;1987;Temperatura media (°C);365;0;365;0,00
+Bagdad;1987;Temperatura máxima (°C);365;0;365;0,00
+Bagdad;1987;Temperatura mínima (°C);365;0;365;0,00
+Bagdad;1987;Velocidad media del viento (m/s);365;0;365;0,00
+Bagdad;1987;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Bagdad;1988;Amplitud térmica (°C);366;38;328;10,38
+Bagdad;1988;Precipitación con cobertura de 24 h (mm);366;0;366;0,00
+Bagdad;1988;Precipitación registrada (mm);366;32;334;8,74
+Bagdad;1988;Presión media al nivel del mar (hPa);366;37;329;10,11
+Bagdad;1988;Punto de rocío medio (°C);366;38;328;10,38
+Bagdad;1988;Temperatura media (°C);366;38;328;10,38
+Bagdad;1988;Temperatura máxima (°C);366;38;328;10,38
+Bagdad;1988;Temperatura mínima (°C);366;38;328;10,38
+Bagdad;1988;Velocidad media del viento (m/s);366;21;345;5,74
+Bagdad;1988;Velocidad máxima sostenida del viento (m/s);366;21;345;5,74
+Bagdad;1989;Amplitud térmica (°C);365;111;254;30,41
+Bagdad;1989;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;1989;Precipitación registrada (mm);365;100;265;27,40
+Bagdad;1989;Presión media al nivel del mar (hPa);365;109;256;29,86
+Bagdad;1989;Punto de rocío medio (°C);365;110;255;30,14
+Bagdad;1989;Temperatura media (°C);365;111;254;30,41
+Bagdad;1989;Temperatura máxima (°C);365;111;254;30,41
+Bagdad;1989;Temperatura mínima (°C);365;111;254;30,41
+Bagdad;1989;Velocidad media del viento (m/s);365;111;254;30,41
+Bagdad;1989;Velocidad máxima sostenida del viento (m/s);365;110;255;30,14
+Bagdad;1990;Amplitud térmica (°C);365;213;152;58,36
+Bagdad;1990;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;1990;Precipitación registrada (mm);365;202;163;55,34
+Bagdad;1990;Presión media al nivel del mar (hPa);365;213;152;58,36
+Bagdad;1990;Punto de rocío medio (°C);365;213;152;58,36
+Bagdad;1990;Temperatura media (°C);365;213;152;58,36
+Bagdad;1990;Temperatura máxima (°C);365;213;152;58,36
+Bagdad;1990;Temperatura mínima (°C);365;213;152;58,36
+Bagdad;1990;Velocidad media del viento (m/s);365;213;152;58,36
+Bagdad;1990;Velocidad máxima sostenida del viento (m/s);365;212;153;58,08
+Bagdad;1991;Amplitud térmica (°C);365;0;365;0,00
+Bagdad;1991;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;1991;Precipitación registrada (mm);365;0;365;0,00
+Bagdad;1991;Presión media al nivel del mar (hPa);365;0;365;0,00
+Bagdad;1991;Punto de rocío medio (°C);365;0;365;0,00
+Bagdad;1991;Temperatura media (°C);365;0;365;0,00
+Bagdad;1991;Temperatura máxima (°C);365;0;365;0,00
+Bagdad;1991;Temperatura mínima (°C);365;0;365;0,00
+Bagdad;1991;Velocidad media del viento (m/s);365;0;365;0,00
+Bagdad;1991;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Bagdad;1992;Amplitud térmica (°C);366;0;366;0,00
+Bagdad;1992;Precipitación con cobertura de 24 h (mm);366;0;366;0,00
+Bagdad;1992;Precipitación registrada (mm);366;0;366;0,00
+Bagdad;1992;Presión media al nivel del mar (hPa);366;0;366;0,00
+Bagdad;1992;Punto de rocío medio (°C);366;0;366;0,00
+Bagdad;1992;Temperatura media (°C);366;0;366;0,00
+Bagdad;1992;Temperatura máxima (°C);366;0;366;0,00
+Bagdad;1992;Temperatura mínima (°C);366;0;366;0,00
+Bagdad;1992;Velocidad media del viento (m/s);366;0;366;0,00
+Bagdad;1992;Velocidad máxima sostenida del viento (m/s);366;0;366;0,00
+Bagdad;1993;Amplitud térmica (°C);365;0;365;0,00
+Bagdad;1993;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;1993;Precipitación registrada (mm);365;0;365;0,00
+Bagdad;1993;Presión media al nivel del mar (hPa);365;0;365;0,00
+Bagdad;1993;Punto de rocío medio (°C);365;0;365;0,00
+Bagdad;1993;Temperatura media (°C);365;0;365;0,00
+Bagdad;1993;Temperatura máxima (°C);365;0;365;0,00
+Bagdad;1993;Temperatura mínima (°C);365;0;365;0,00
+Bagdad;1993;Velocidad media del viento (m/s);365;0;365;0,00
+Bagdad;1993;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Bagdad;1994;Amplitud térmica (°C);365;0;365;0,00
+Bagdad;1994;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;1994;Precipitación registrada (mm);365;0;365;0,00
+Bagdad;1994;Presión media al nivel del mar (hPa);365;0;365;0,00
+Bagdad;1994;Punto de rocío medio (°C);365;0;365;0,00
+Bagdad;1994;Temperatura media (°C);365;0;365;0,00
+Bagdad;1994;Temperatura máxima (°C);365;0;365;0,00
+Bagdad;1994;Temperatura mínima (°C);365;0;365;0,00
+Bagdad;1994;Velocidad media del viento (m/s);365;0;365;0,00
+Bagdad;1994;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Bagdad;1995;Amplitud térmica (°C);365;0;365;0,00
+Bagdad;1995;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;1995;Precipitación registrada (mm);365;0;365;0,00
+Bagdad;1995;Presión media al nivel del mar (hPa);365;0;365;0,00
+Bagdad;1995;Punto de rocío medio (°C);365;0;365;0,00
+Bagdad;1995;Temperatura media (°C);365;0;365;0,00
+Bagdad;1995;Temperatura máxima (°C);365;0;365;0,00
+Bagdad;1995;Temperatura mínima (°C);365;0;365;0,00
+Bagdad;1995;Velocidad media del viento (m/s);365;0;365;0,00
+Bagdad;1995;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Bagdad;1996;Amplitud térmica (°C);366;0;366;0,00
+Bagdad;1996;Precipitación con cobertura de 24 h (mm);366;0;366;0,00
+Bagdad;1996;Precipitación registrada (mm);366;0;366;0,00
+Bagdad;1996;Presión media al nivel del mar (hPa);366;0;366;0,00
+Bagdad;1996;Punto de rocío medio (°C);366;0;366;0,00
+Bagdad;1996;Temperatura media (°C);366;0;366;0,00
+Bagdad;1996;Temperatura máxima (°C);366;0;366;0,00
+Bagdad;1996;Temperatura mínima (°C);366;0;366;0,00
+Bagdad;1996;Velocidad media del viento (m/s);366;0;366;0,00
+Bagdad;1996;Velocidad máxima sostenida del viento (m/s);366;0;366;0,00
+Bagdad;1997;Amplitud térmica (°C);365;0;365;0,00
+Bagdad;1997;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;1997;Precipitación registrada (mm);365;0;365;0,00
+Bagdad;1997;Presión media al nivel del mar (hPa);365;0;365;0,00
+Bagdad;1997;Punto de rocío medio (°C);365;0;365;0,00
+Bagdad;1997;Temperatura media (°C);365;0;365;0,00
+Bagdad;1997;Temperatura máxima (°C);365;0;365;0,00
+Bagdad;1997;Temperatura mínima (°C);365;0;365;0,00
+Bagdad;1997;Velocidad media del viento (m/s);365;0;365;0,00
+Bagdad;1997;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Bagdad;1998;Amplitud térmica (°C);365;0;365;0,00
+Bagdad;1998;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;1998;Precipitación registrada (mm);365;0;365;0,00
+Bagdad;1998;Presión media al nivel del mar (hPa);365;0;365;0,00
+Bagdad;1998;Punto de rocío medio (°C);365;0;365;0,00
+Bagdad;1998;Temperatura media (°C);365;0;365;0,00
+Bagdad;1998;Temperatura máxima (°C);365;0;365;0,00
+Bagdad;1998;Temperatura mínima (°C);365;0;365;0,00
+Bagdad;1998;Velocidad media del viento (m/s);365;0;365;0,00
+Bagdad;1998;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Bagdad;1999;Amplitud térmica (°C);365;0;365;0,00
+Bagdad;1999;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;1999;Precipitación registrada (mm);365;0;365;0,00
+Bagdad;1999;Presión media al nivel del mar (hPa);365;0;365;0,00
+Bagdad;1999;Punto de rocío medio (°C);365;0;365;0,00
+Bagdad;1999;Temperatura media (°C);365;0;365;0,00
+Bagdad;1999;Temperatura máxima (°C);365;0;365;0,00
+Bagdad;1999;Temperatura mínima (°C);365;0;365;0,00
+Bagdad;1999;Velocidad media del viento (m/s);365;0;365;0,00
+Bagdad;1999;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Bagdad;2000;Amplitud térmica (°C);366;0;366;0,00
+Bagdad;2000;Precipitación con cobertura de 24 h (mm);366;0;366;0,00
+Bagdad;2000;Precipitación registrada (mm);366;0;366;0,00
+Bagdad;2000;Presión media al nivel del mar (hPa);366;0;366;0,00
+Bagdad;2000;Punto de rocío medio (°C);366;0;366;0,00
+Bagdad;2000;Temperatura media (°C);366;0;366;0,00
+Bagdad;2000;Temperatura máxima (°C);366;0;366;0,00
+Bagdad;2000;Temperatura mínima (°C);366;0;366;0,00
+Bagdad;2000;Velocidad media del viento (m/s);366;0;366;0,00
+Bagdad;2000;Velocidad máxima sostenida del viento (m/s);366;0;366;0,00
+Bagdad;2001;Amplitud térmica (°C);365;0;365;0,00
+Bagdad;2001;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;2001;Precipitación registrada (mm);365;0;365;0,00
+Bagdad;2001;Presión media al nivel del mar (hPa);365;0;365;0,00
+Bagdad;2001;Punto de rocío medio (°C);365;0;365;0,00
+Bagdad;2001;Temperatura media (°C);365;0;365;0,00
+Bagdad;2001;Temperatura máxima (°C);365;0;365;0,00
+Bagdad;2001;Temperatura mínima (°C);365;0;365;0,00
+Bagdad;2001;Velocidad media del viento (m/s);365;0;365;0,00
+Bagdad;2001;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Bagdad;2002;Amplitud térmica (°C);365;0;365;0,00
+Bagdad;2002;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;2002;Precipitación registrada (mm);365;0;365;0,00
+Bagdad;2002;Presión media al nivel del mar (hPa);365;0;365;0,00
+Bagdad;2002;Punto de rocío medio (°C);365;0;365;0,00
+Bagdad;2002;Temperatura media (°C);365;0;365;0,00
+Bagdad;2002;Temperatura máxima (°C);365;0;365;0,00
+Bagdad;2002;Temperatura mínima (°C);365;0;365;0,00
+Bagdad;2002;Velocidad media del viento (m/s);365;0;365;0,00
+Bagdad;2002;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Bagdad;2003;Amplitud térmica (°C);365;0;365;0,00
+Bagdad;2003;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;2003;Precipitación registrada (mm);365;0;365;0,00
+Bagdad;2003;Presión media al nivel del mar (hPa);365;0;365;0,00
+Bagdad;2003;Punto de rocío medio (°C);365;0;365;0,00
+Bagdad;2003;Temperatura media (°C);365;0;365;0,00
+Bagdad;2003;Temperatura máxima (°C);365;0;365;0,00
+Bagdad;2003;Temperatura mínima (°C);365;0;365;0,00
+Bagdad;2003;Velocidad media del viento (m/s);365;0;365;0,00
+Bagdad;2003;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Bagdad;2004;Amplitud térmica (°C);366;0;366;0,00
+Bagdad;2004;Precipitación con cobertura de 24 h (mm);366;0;366;0,00
+Bagdad;2004;Precipitación registrada (mm);366;0;366;0,00
+Bagdad;2004;Presión media al nivel del mar (hPa);366;0;366;0,00
+Bagdad;2004;Punto de rocío medio (°C);366;0;366;0,00
+Bagdad;2004;Temperatura media (°C);366;0;366;0,00
+Bagdad;2004;Temperatura máxima (°C);366;0;366;0,00
+Bagdad;2004;Temperatura mínima (°C);366;0;366;0,00
+Bagdad;2004;Velocidad media del viento (m/s);366;0;366;0,00
+Bagdad;2004;Velocidad máxima sostenida del viento (m/s);366;0;366;0,00
+Bagdad;2005;Amplitud térmica (°C);365;0;365;0,00
+Bagdad;2005;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;2005;Precipitación registrada (mm);365;0;365;0,00
+Bagdad;2005;Presión media al nivel del mar (hPa);365;0;365;0,00
+Bagdad;2005;Punto de rocío medio (°C);365;0;365;0,00
+Bagdad;2005;Temperatura media (°C);365;0;365;0,00
+Bagdad;2005;Temperatura máxima (°C);365;0;365;0,00
+Bagdad;2005;Temperatura mínima (°C);365;0;365;0,00
+Bagdad;2005;Velocidad media del viento (m/s);365;0;365;0,00
+Bagdad;2005;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Bagdad;2006;Amplitud térmica (°C);365;0;365;0,00
+Bagdad;2006;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;2006;Precipitación registrada (mm);365;0;365;0,00
+Bagdad;2006;Presión media al nivel del mar (hPa);365;0;365;0,00
+Bagdad;2006;Punto de rocío medio (°C);365;0;365;0,00
+Bagdad;2006;Temperatura media (°C);365;0;365;0,00
+Bagdad;2006;Temperatura máxima (°C);365;0;365;0,00
+Bagdad;2006;Temperatura mínima (°C);365;0;365;0,00
+Bagdad;2006;Velocidad media del viento (m/s);365;0;365;0,00
+Bagdad;2006;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Bagdad;2007;Amplitud térmica (°C);365;0;365;0,00
+Bagdad;2007;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;2007;Precipitación registrada (mm);365;0;365;0,00
+Bagdad;2007;Presión media al nivel del mar (hPa);365;0;365;0,00
+Bagdad;2007;Punto de rocío medio (°C);365;0;365;0,00
+Bagdad;2007;Temperatura media (°C);365;0;365;0,00
+Bagdad;2007;Temperatura máxima (°C);365;0;365;0,00
+Bagdad;2007;Temperatura mínima (°C);365;0;365;0,00
+Bagdad;2007;Velocidad media del viento (m/s);365;0;365;0,00
+Bagdad;2007;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Bagdad;2008;Amplitud térmica (°C);366;0;366;0,00
+Bagdad;2008;Precipitación con cobertura de 24 h (mm);366;0;366;0,00
+Bagdad;2008;Precipitación registrada (mm);366;0;366;0,00
+Bagdad;2008;Presión media al nivel del mar (hPa);366;0;366;0,00
+Bagdad;2008;Punto de rocío medio (°C);366;0;366;0,00
+Bagdad;2008;Temperatura media (°C);366;0;366;0,00
+Bagdad;2008;Temperatura máxima (°C);366;0;366;0,00
+Bagdad;2008;Temperatura mínima (°C);366;0;366;0,00
+Bagdad;2008;Velocidad media del viento (m/s);366;0;366;0,00
+Bagdad;2008;Velocidad máxima sostenida del viento (m/s);366;0;366;0,00
+Bagdad;2009;Amplitud térmica (°C);365;85;280;23,29
+Bagdad;2009;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Bagdad;2009;Precipitación registrada (mm);365;85;280;23,29
+Bagdad;2009;Presión media al nivel del mar (hPa);365;46;319;12,60
+Bagdad;2009;Punto de rocío medio (°C);365;85;280;23,29
+Bagdad;2009;Temperatura media (°C);365;85;280;23,29
+Bagdad;2009;Temperatura máxima (°C);365;85;280;23,29
+Bagdad;2009;Temperatura mínima (°C);365;85;280;23,29
+Bagdad;2009;Velocidad media del viento (m/s);365;84;281;23,01
+Bagdad;2009;Velocidad máxima sostenida del viento (m/s);365;84;281;23,01
+Bagdad;2010;Amplitud térmica (°C);365;343;22;93,97
+Bagdad;2010;Precipitación con cobertura de 24 h (mm);365;114;251;31,23
+Bagdad;2010;Precipitación registrada (mm);365;340;25;93,15
+Bagdad;2010;Presión media al nivel del mar (hPa);365;323;42;88,49
+Bagdad;2010;Punto de rocío medio (°C);365;343;22;93,97
+Bagdad;2010;Temperatura media (°C);365;343;22;93,97
+Bagdad;2010;Temperatura máxima (°C);365;343;22;93,97
+Bagdad;2010;Temperatura mínima (°C);365;343;22;93,97
+Bagdad;2010;Velocidad media del viento (m/s);365;343;22;93,97
+Bagdad;2010;Velocidad máxima sostenida del viento (m/s);365;343;22;93,97
 Bagdad;2011;Amplitud térmica (°C);365;365;0;100,00
 Bagdad;2011;Precipitación con cobertura de 24 h (mm);365;283;82;77,53
 Bagdad;2011;Precipitación registrada (mm);365;365;0;100,00
@@ -139,6 +699,636 @@ Bagdad;2024;Temperatura máxima (°C);366;354;12;96,72
 Bagdad;2024;Temperatura mínima (°C);366;354;12;96,72
 Bagdad;2024;Velocidad media del viento (m/s);366;354;12;96,72
 Bagdad;2024;Velocidad máxima sostenida del viento (m/s);366;354;12;96,72
+Bagdad;2025;Amplitud térmica (°C);365;235;130;64,38
+Bagdad;2025;Precipitación con cobertura de 24 h (mm);365;152;213;41,64
+Bagdad;2025;Precipitación registrada (mm);365;233;132;63,84
+Bagdad;2025;Presión media al nivel del mar (hPa);365;178;187;48,77
+Bagdad;2025;Punto de rocío medio (°C);365;235;130;64,38
+Bagdad;2025;Temperatura media (°C);365;235;130;64,38
+Bagdad;2025;Temperatura máxima (°C);365;235;130;64,38
+Bagdad;2025;Temperatura mínima (°C);365;235;130;64,38
+Bagdad;2025;Velocidad media del viento (m/s);365;235;130;64,38
+Bagdad;2025;Velocidad máxima sostenida del viento (m/s);365;235;130;64,38
+Basora;1949;Amplitud térmica (°C);365;364;1;99,73
+Basora;1949;Precipitación con cobertura de 24 h (mm);365;352;13;96,44
+Basora;1949;Precipitación registrada (mm);365;364;1;99,73
+Basora;1949;Presión media al nivel del mar (hPa);365;364;1;99,73
+Basora;1949;Punto de rocío medio (°C);365;0;365;0,00
+Basora;1949;Temperatura media (°C);365;364;1;99,73
+Basora;1949;Temperatura máxima (°C);365;364;1;99,73
+Basora;1949;Temperatura mínima (°C);365;364;1;99,73
+Basora;1949;Velocidad media del viento (m/s);365;364;1;99,73
+Basora;1949;Velocidad máxima sostenida del viento (m/s);365;364;1;99,73
+Basora;1950;Amplitud térmica (°C);365;365;0;100,00
+Basora;1950;Precipitación con cobertura de 24 h (mm);365;353;12;96,71
+Basora;1950;Precipitación registrada (mm);365;361;4;98,90
+Basora;1950;Presión media al nivel del mar (hPa);365;365;0;100,00
+Basora;1950;Punto de rocío medio (°C);365;0;365;0,00
+Basora;1950;Temperatura media (°C);365;365;0;100,00
+Basora;1950;Temperatura máxima (°C);365;365;0;100,00
+Basora;1950;Temperatura mínima (°C);365;365;0;100,00
+Basora;1950;Velocidad media del viento (m/s);365;365;0;100,00
+Basora;1950;Velocidad máxima sostenida del viento (m/s);365;363;2;99,45
+Basora;1951;Amplitud térmica (°C);365;362;3;99,18
+Basora;1951;Precipitación con cobertura de 24 h (mm);365;346;19;94,79
+Basora;1951;Precipitación registrada (mm);365;359;6;98,36
+Basora;1951;Presión media al nivel del mar (hPa);365;362;3;99,18
+Basora;1951;Punto de rocío medio (°C);365;0;365;0,00
+Basora;1951;Temperatura media (°C);365;362;3;99,18
+Basora;1951;Temperatura máxima (°C);365;362;3;99,18
+Basora;1951;Temperatura mínima (°C);365;362;3;99,18
+Basora;1951;Velocidad media del viento (m/s);365;362;3;99,18
+Basora;1951;Velocidad máxima sostenida del viento (m/s);365;362;3;99,18
+Basora;1952;Amplitud térmica (°C);366;366;0;100,00
+Basora;1952;Precipitación con cobertura de 24 h (mm);366;354;12;96,72
+Basora;1952;Precipitación registrada (mm);366;360;6;98,36
+Basora;1952;Presión media al nivel del mar (hPa);366;366;0;100,00
+Basora;1952;Punto de rocío medio (°C);366;0;366;0,00
+Basora;1952;Temperatura media (°C);366;366;0;100,00
+Basora;1952;Temperatura máxima (°C);366;366;0;100,00
+Basora;1952;Temperatura mínima (°C);366;366;0;100,00
+Basora;1952;Velocidad media del viento (m/s);366;366;0;100,00
+Basora;1952;Velocidad máxima sostenida del viento (m/s);366;366;0;100,00
+Basora;1953;Amplitud térmica (°C);365;365;0;100,00
+Basora;1953;Precipitación con cobertura de 24 h (mm);365;333;32;91,23
+Basora;1953;Precipitación registrada (mm);365;357;8;97,81
+Basora;1953;Presión media al nivel del mar (hPa);365;365;0;100,00
+Basora;1953;Punto de rocío medio (°C);365;0;365;0,00
+Basora;1953;Temperatura media (°C);365;365;0;100,00
+Basora;1953;Temperatura máxima (°C);365;365;0;100,00
+Basora;1953;Temperatura mínima (°C);365;365;0;100,00
+Basora;1953;Velocidad media del viento (m/s);365;365;0;100,00
+Basora;1953;Velocidad máxima sostenida del viento (m/s);365;365;0;100,00
+Basora;1954;Amplitud térmica (°C);365;365;0;100,00
+Basora;1954;Precipitación con cobertura de 24 h (mm);365;365;0;100,00
+Basora;1954;Precipitación registrada (mm);365;365;0;100,00
+Basora;1954;Presión media al nivel del mar (hPa);365;365;0;100,00
+Basora;1954;Punto de rocío medio (°C);365;365;0;100,00
+Basora;1954;Temperatura media (°C);365;365;0;100,00
+Basora;1954;Temperatura máxima (°C);365;365;0;100,00
+Basora;1954;Temperatura mínima (°C);365;365;0;100,00
+Basora;1954;Velocidad media del viento (m/s);365;365;0;100,00
+Basora;1954;Velocidad máxima sostenida del viento (m/s);365;365;0;100,00
+Basora;1955;Amplitud térmica (°C);365;365;0;100,00
+Basora;1955;Precipitación con cobertura de 24 h (mm);365;365;0;100,00
+Basora;1955;Precipitación registrada (mm);365;365;0;100,00
+Basora;1955;Presión media al nivel del mar (hPa);365;365;0;100,00
+Basora;1955;Punto de rocío medio (°C);365;365;0;100,00
+Basora;1955;Temperatura media (°C);365;365;0;100,00
+Basora;1955;Temperatura máxima (°C);365;365;0;100,00
+Basora;1955;Temperatura mínima (°C);365;365;0;100,00
+Basora;1955;Velocidad media del viento (m/s);365;365;0;100,00
+Basora;1955;Velocidad máxima sostenida del viento (m/s);365;365;0;100,00
+Basora;1956;Amplitud térmica (°C);366;0;366;0,00
+Basora;1956;Precipitación con cobertura de 24 h (mm);366;0;366;0,00
+Basora;1956;Precipitación registrada (mm);366;0;366;0,00
+Basora;1956;Presión media al nivel del mar (hPa);366;0;366;0,00
+Basora;1956;Punto de rocío medio (°C);366;0;366;0,00
+Basora;1956;Temperatura media (°C);366;0;366;0,00
+Basora;1956;Temperatura máxima (°C);366;0;366;0,00
+Basora;1956;Temperatura mínima (°C);366;0;366;0,00
+Basora;1956;Velocidad media del viento (m/s);366;0;366;0,00
+Basora;1956;Velocidad máxima sostenida del viento (m/s);366;0;366;0,00
+Basora;1957;Amplitud térmica (°C);365;184;181;50,41
+Basora;1957;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1957;Precipitación registrada (mm);365;176;189;48,22
+Basora;1957;Presión media al nivel del mar (hPa);365;184;181;50,41
+Basora;1957;Punto de rocío medio (°C);365;184;181;50,41
+Basora;1957;Temperatura media (°C);365;184;181;50,41
+Basora;1957;Temperatura máxima (°C);365;184;181;50,41
+Basora;1957;Temperatura mínima (°C);365;184;181;50,41
+Basora;1957;Velocidad media del viento (m/s);365;184;181;50,41
+Basora;1957;Velocidad máxima sostenida del viento (m/s);365;184;181;50,41
+Basora;1958;Amplitud térmica (°C);365;363;2;99,45
+Basora;1958;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1958;Precipitación registrada (mm);365;338;27;92,60
+Basora;1958;Presión media al nivel del mar (hPa);365;363;2;99,45
+Basora;1958;Punto de rocío medio (°C);365;361;4;98,90
+Basora;1958;Temperatura media (°C);365;363;2;99,45
+Basora;1958;Temperatura máxima (°C);365;363;2;99,45
+Basora;1958;Temperatura mínima (°C);365;363;2;99,45
+Basora;1958;Velocidad media del viento (m/s);365;362;3;99,18
+Basora;1958;Velocidad máxima sostenida del viento (m/s);365;358;7;98,08
+Basora;1959;Amplitud térmica (°C);365;0;365;0,00
+Basora;1959;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1959;Precipitación registrada (mm);365;0;365;0,00
+Basora;1959;Presión media al nivel del mar (hPa);365;0;365;0,00
+Basora;1959;Punto de rocío medio (°C);365;0;365;0,00
+Basora;1959;Temperatura media (°C);365;0;365;0,00
+Basora;1959;Temperatura máxima (°C);365;0;365;0,00
+Basora;1959;Temperatura mínima (°C);365;0;365;0,00
+Basora;1959;Velocidad media del viento (m/s);365;0;365;0,00
+Basora;1959;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Basora;1960;Amplitud térmica (°C);366;0;366;0,00
+Basora;1960;Precipitación con cobertura de 24 h (mm);366;0;366;0,00
+Basora;1960;Precipitación registrada (mm);366;0;366;0,00
+Basora;1960;Presión media al nivel del mar (hPa);366;0;366;0,00
+Basora;1960;Punto de rocío medio (°C);366;0;366;0,00
+Basora;1960;Temperatura media (°C);366;0;366;0,00
+Basora;1960;Temperatura máxima (°C);366;0;366;0,00
+Basora;1960;Temperatura mínima (°C);366;0;366;0,00
+Basora;1960;Velocidad media del viento (m/s);366;0;366;0,00
+Basora;1960;Velocidad máxima sostenida del viento (m/s);366;0;366;0,00
+Basora;1961;Amplitud térmica (°C);365;0;365;0,00
+Basora;1961;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1961;Precipitación registrada (mm);365;0;365;0,00
+Basora;1961;Presión media al nivel del mar (hPa);365;0;365;0,00
+Basora;1961;Punto de rocío medio (°C);365;0;365;0,00
+Basora;1961;Temperatura media (°C);365;0;365;0,00
+Basora;1961;Temperatura máxima (°C);365;0;365;0,00
+Basora;1961;Temperatura mínima (°C);365;0;365;0,00
+Basora;1961;Velocidad media del viento (m/s);365;0;365;0,00
+Basora;1961;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Basora;1962;Amplitud térmica (°C);365;0;365;0,00
+Basora;1962;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1962;Precipitación registrada (mm);365;0;365;0,00
+Basora;1962;Presión media al nivel del mar (hPa);365;0;365;0,00
+Basora;1962;Punto de rocío medio (°C);365;0;365;0,00
+Basora;1962;Temperatura media (°C);365;0;365;0,00
+Basora;1962;Temperatura máxima (°C);365;0;365;0,00
+Basora;1962;Temperatura mínima (°C);365;0;365;0,00
+Basora;1962;Velocidad media del viento (m/s);365;0;365;0,00
+Basora;1962;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Basora;1963;Amplitud térmica (°C);365;39;326;10,68
+Basora;1963;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1963;Precipitación registrada (mm);365;37;328;10,14
+Basora;1963;Presión media al nivel del mar (hPa);365;38;327;10,41
+Basora;1963;Punto de rocío medio (°C);365;39;326;10,68
+Basora;1963;Temperatura media (°C);365;39;326;10,68
+Basora;1963;Temperatura máxima (°C);365;39;326;10,68
+Basora;1963;Temperatura mínima (°C);365;39;326;10,68
+Basora;1963;Velocidad media del viento (m/s);365;38;327;10,41
+Basora;1963;Velocidad máxima sostenida del viento (m/s);365;38;327;10,41
+Basora;1964;Amplitud térmica (°C);366;1;365;0,27
+Basora;1964;Precipitación con cobertura de 24 h (mm);366;0;366;0,00
+Basora;1964;Precipitación registrada (mm);366;1;365;0,27
+Basora;1964;Presión media al nivel del mar (hPa);366;0;366;0,00
+Basora;1964;Punto de rocío medio (°C);366;1;365;0,27
+Basora;1964;Temperatura media (°C);366;1;365;0,27
+Basora;1964;Temperatura máxima (°C);366;1;365;0,27
+Basora;1964;Temperatura mínima (°C);366;1;365;0,27
+Basora;1964;Velocidad media del viento (m/s);366;1;365;0,27
+Basora;1964;Velocidad máxima sostenida del viento (m/s);366;1;365;0,27
+Basora;1965;Amplitud térmica (°C);365;0;365;0,00
+Basora;1965;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1965;Precipitación registrada (mm);365;0;365;0,00
+Basora;1965;Presión media al nivel del mar (hPa);365;0;365;0,00
+Basora;1965;Punto de rocío medio (°C);365;0;365;0,00
+Basora;1965;Temperatura media (°C);365;0;365;0,00
+Basora;1965;Temperatura máxima (°C);365;0;365;0,00
+Basora;1965;Temperatura mínima (°C);365;0;365;0,00
+Basora;1965;Velocidad media del viento (m/s);365;0;365;0,00
+Basora;1965;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Basora;1966;Amplitud térmica (°C);365;0;365;0,00
+Basora;1966;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1966;Precipitación registrada (mm);365;0;365;0,00
+Basora;1966;Presión media al nivel del mar (hPa);365;0;365;0,00
+Basora;1966;Punto de rocío medio (°C);365;0;365;0,00
+Basora;1966;Temperatura media (°C);365;0;365;0,00
+Basora;1966;Temperatura máxima (°C);365;0;365;0,00
+Basora;1966;Temperatura mínima (°C);365;0;365;0,00
+Basora;1966;Velocidad media del viento (m/s);365;0;365;0,00
+Basora;1966;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Basora;1967;Amplitud térmica (°C);365;20;345;5,48
+Basora;1967;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1967;Precipitación registrada (mm);365;19;346;5,21
+Basora;1967;Presión media al nivel del mar (hPa);365;16;349;4,38
+Basora;1967;Punto de rocío medio (°C);365;18;347;4,93
+Basora;1967;Temperatura media (°C);365;20;345;5,48
+Basora;1967;Temperatura máxima (°C);365;20;345;5,48
+Basora;1967;Temperatura mínima (°C);365;20;345;5,48
+Basora;1967;Velocidad media del viento (m/s);365;20;345;5,48
+Basora;1967;Velocidad máxima sostenida del viento (m/s);365;20;345;5,48
+Basora;1968;Amplitud térmica (°C);366;136;230;37,16
+Basora;1968;Precipitación con cobertura de 24 h (mm);366;0;366;0,00
+Basora;1968;Precipitación registrada (mm);366;119;247;32,51
+Basora;1968;Presión media al nivel del mar (hPa);366;50;316;13,66
+Basora;1968;Punto de rocío medio (°C);366;134;232;36,61
+Basora;1968;Temperatura media (°C);366;136;230;37,16
+Basora;1968;Temperatura máxima (°C);366;136;230;37,16
+Basora;1968;Temperatura mínima (°C);366;136;230;37,16
+Basora;1968;Velocidad media del viento (m/s);366;136;230;37,16
+Basora;1968;Velocidad máxima sostenida del viento (m/s);366;136;230;37,16
+Basora;1969;Amplitud térmica (°C);365;0;365;0,00
+Basora;1969;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1969;Precipitación registrada (mm);365;0;365;0,00
+Basora;1969;Presión media al nivel del mar (hPa);365;0;365;0,00
+Basora;1969;Punto de rocío medio (°C);365;0;365;0,00
+Basora;1969;Temperatura media (°C);365;0;365;0,00
+Basora;1969;Temperatura máxima (°C);365;0;365;0,00
+Basora;1969;Temperatura mínima (°C);365;0;365;0,00
+Basora;1969;Velocidad media del viento (m/s);365;0;365;0,00
+Basora;1969;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Basora;1970;Amplitud térmica (°C);365;0;365;0,00
+Basora;1970;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1970;Precipitación registrada (mm);365;0;365;0,00
+Basora;1970;Presión media al nivel del mar (hPa);365;0;365;0,00
+Basora;1970;Punto de rocío medio (°C);365;0;365;0,00
+Basora;1970;Temperatura media (°C);365;0;365;0,00
+Basora;1970;Temperatura máxima (°C);365;0;365;0,00
+Basora;1970;Temperatura mínima (°C);365;0;365;0,00
+Basora;1970;Velocidad media del viento (m/s);365;0;365;0,00
+Basora;1970;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Basora;1971;Amplitud térmica (°C);365;0;365;0,00
+Basora;1971;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1971;Precipitación registrada (mm);365;0;365;0,00
+Basora;1971;Presión media al nivel del mar (hPa);365;0;365;0,00
+Basora;1971;Punto de rocío medio (°C);365;0;365;0,00
+Basora;1971;Temperatura media (°C);365;0;365;0,00
+Basora;1971;Temperatura máxima (°C);365;0;365;0,00
+Basora;1971;Temperatura mínima (°C);365;0;365;0,00
+Basora;1971;Velocidad media del viento (m/s);365;0;365;0,00
+Basora;1971;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Basora;1972;Amplitud térmica (°C);366;0;366;0,00
+Basora;1972;Precipitación con cobertura de 24 h (mm);366;0;366;0,00
+Basora;1972;Precipitación registrada (mm);366;0;366;0,00
+Basora;1972;Presión media al nivel del mar (hPa);366;0;366;0,00
+Basora;1972;Punto de rocío medio (°C);366;0;366;0,00
+Basora;1972;Temperatura media (°C);366;0;366;0,00
+Basora;1972;Temperatura máxima (°C);366;0;366;0,00
+Basora;1972;Temperatura mínima (°C);366;0;366;0,00
+Basora;1972;Velocidad media del viento (m/s);366;0;366;0,00
+Basora;1972;Velocidad máxima sostenida del viento (m/s);366;0;366;0,00
+Basora;1973;Amplitud térmica (°C);365;354;11;96,99
+Basora;1973;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1973;Precipitación registrada (mm);365;316;49;86,58
+Basora;1973;Presión media al nivel del mar (hPa);365;263;102;72,05
+Basora;1973;Punto de rocío medio (°C);365;354;11;96,99
+Basora;1973;Temperatura media (°C);365;354;11;96,99
+Basora;1973;Temperatura máxima (°C);365;354;11;96,99
+Basora;1973;Temperatura mínima (°C);365;354;11;96,99
+Basora;1973;Velocidad media del viento (m/s);365;354;11;96,99
+Basora;1973;Velocidad máxima sostenida del viento (m/s);365;354;11;96,99
+Basora;1974;Amplitud térmica (°C);365;364;1;99,73
+Basora;1974;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1974;Precipitación registrada (mm);365;305;60;83,56
+Basora;1974;Presión media al nivel del mar (hPa);365;309;56;84,66
+Basora;1974;Punto de rocío medio (°C);365;364;1;99,73
+Basora;1974;Temperatura media (°C);365;364;1;99,73
+Basora;1974;Temperatura máxima (°C);365;364;1;99,73
+Basora;1974;Temperatura mínima (°C);365;364;1;99,73
+Basora;1974;Velocidad media del viento (m/s);365;364;1;99,73
+Basora;1974;Velocidad máxima sostenida del viento (m/s);365;363;2;99,45
+Basora;1975;Amplitud térmica (°C);365;345;20;94,52
+Basora;1975;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1975;Precipitación registrada (mm);365;295;70;80,82
+Basora;1975;Presión media al nivel del mar (hPa);365;307;58;84,11
+Basora;1975;Punto de rocío medio (°C);365;343;22;93,97
+Basora;1975;Temperatura media (°C);365;346;19;94,79
+Basora;1975;Temperatura máxima (°C);365;346;19;94,79
+Basora;1975;Temperatura mínima (°C);365;345;20;94,52
+Basora;1975;Velocidad media del viento (m/s);365;344;21;94,25
+Basora;1975;Velocidad máxima sostenida del viento (m/s);365;343;22;93,97
+Basora;1976;Amplitud térmica (°C);366;313;53;85,52
+Basora;1976;Precipitación con cobertura de 24 h (mm);366;0;366;0,00
+Basora;1976;Precipitación registrada (mm);366;275;91;75,14
+Basora;1976;Presión media al nivel del mar (hPa);366;258;108;70,49
+Basora;1976;Punto de rocío medio (°C);366;308;58;84,15
+Basora;1976;Temperatura media (°C);366;313;53;85,52
+Basora;1976;Temperatura máxima (°C);366;313;53;85,52
+Basora;1976;Temperatura mínima (°C);366;313;53;85,52
+Basora;1976;Velocidad media del viento (m/s);366;306;60;83,61
+Basora;1976;Velocidad máxima sostenida del viento (m/s);366;305;61;83,33
+Basora;1977;Amplitud térmica (°C);365;358;7;98,08
+Basora;1977;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1977;Precipitación registrada (mm);365;315;50;86,30
+Basora;1977;Presión media al nivel del mar (hPa);365;338;27;92,60
+Basora;1977;Punto de rocío medio (°C);365;357;8;97,81
+Basora;1977;Temperatura media (°C);365;358;7;98,08
+Basora;1977;Temperatura máxima (°C);365;358;7;98,08
+Basora;1977;Temperatura mínima (°C);365;358;7;98,08
+Basora;1977;Velocidad media del viento (m/s);365;357;8;97,81
+Basora;1977;Velocidad máxima sostenida del viento (m/s);365;357;8;97,81
+Basora;1978;Amplitud térmica (°C);365;360;5;98,63
+Basora;1978;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1978;Precipitación registrada (mm);365;327;38;89,59
+Basora;1978;Presión media al nivel del mar (hPa);365;348;17;95,34
+Basora;1978;Punto de rocío medio (°C);365;361;4;98,90
+Basora;1978;Temperatura media (°C);365;361;4;98,90
+Basora;1978;Temperatura máxima (°C);365;360;5;98,63
+Basora;1978;Temperatura mínima (°C);365;361;4;98,90
+Basora;1978;Velocidad media del viento (m/s);365;360;5;98,63
+Basora;1978;Velocidad máxima sostenida del viento (m/s);365;359;6;98,36
+Basora;1979;Amplitud térmica (°C);365;364;1;99,73
+Basora;1979;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1979;Precipitación registrada (mm);365;321;44;87,95
+Basora;1979;Presión media al nivel del mar (hPa);365;362;3;99,18
+Basora;1979;Punto de rocío medio (°C);365;364;1;99,73
+Basora;1979;Temperatura media (°C);365;364;1;99,73
+Basora;1979;Temperatura máxima (°C);365;364;1;99,73
+Basora;1979;Temperatura mínima (°C);365;364;1;99,73
+Basora;1979;Velocidad media del viento (m/s);365;363;2;99,45
+Basora;1979;Velocidad máxima sostenida del viento (m/s);365;362;3;99,18
+Basora;1980;Amplitud térmica (°C);366;266;100;72,68
+Basora;1980;Precipitación con cobertura de 24 h (mm);366;2;364;0,55
+Basora;1980;Precipitación registrada (mm);366;235;131;64,21
+Basora;1980;Presión media al nivel del mar (hPa);366;264;102;72,13
+Basora;1980;Punto de rocío medio (°C);366;266;100;72,68
+Basora;1980;Temperatura media (°C);366;266;100;72,68
+Basora;1980;Temperatura máxima (°C);366;266;100;72,68
+Basora;1980;Temperatura mínima (°C);366;266;100;72,68
+Basora;1980;Velocidad media del viento (m/s);366;266;100;72,68
+Basora;1980;Velocidad máxima sostenida del viento (m/s);366;266;100;72,68
+Basora;1981;Amplitud térmica (°C);365;0;365;0,00
+Basora;1981;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1981;Precipitación registrada (mm);365;0;365;0,00
+Basora;1981;Presión media al nivel del mar (hPa);365;0;365;0,00
+Basora;1981;Punto de rocío medio (°C);365;0;365;0,00
+Basora;1981;Temperatura media (°C);365;0;365;0,00
+Basora;1981;Temperatura máxima (°C);365;0;365;0,00
+Basora;1981;Temperatura mínima (°C);365;0;365;0,00
+Basora;1981;Velocidad media del viento (m/s);365;0;365;0,00
+Basora;1981;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Basora;1982;Amplitud térmica (°C);365;0;365;0,00
+Basora;1982;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1982;Precipitación registrada (mm);365;0;365;0,00
+Basora;1982;Presión media al nivel del mar (hPa);365;0;365;0,00
+Basora;1982;Punto de rocío medio (°C);365;0;365;0,00
+Basora;1982;Temperatura media (°C);365;0;365;0,00
+Basora;1982;Temperatura máxima (°C);365;0;365;0,00
+Basora;1982;Temperatura mínima (°C);365;0;365;0,00
+Basora;1982;Velocidad media del viento (m/s);365;0;365;0,00
+Basora;1982;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Basora;1983;Amplitud térmica (°C);365;0;365;0,00
+Basora;1983;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1983;Precipitación registrada (mm);365;0;365;0,00
+Basora;1983;Presión media al nivel del mar (hPa);365;0;365;0,00
+Basora;1983;Punto de rocío medio (°C);365;0;365;0,00
+Basora;1983;Temperatura media (°C);365;0;365;0,00
+Basora;1983;Temperatura máxima (°C);365;0;365;0,00
+Basora;1983;Temperatura mínima (°C);365;0;365;0,00
+Basora;1983;Velocidad media del viento (m/s);365;0;365;0,00
+Basora;1983;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Basora;1984;Amplitud térmica (°C);366;0;366;0,00
+Basora;1984;Precipitación con cobertura de 24 h (mm);366;0;366;0,00
+Basora;1984;Precipitación registrada (mm);366;0;366;0,00
+Basora;1984;Presión media al nivel del mar (hPa);366;0;366;0,00
+Basora;1984;Punto de rocío medio (°C);366;0;366;0,00
+Basora;1984;Temperatura media (°C);366;0;366;0,00
+Basora;1984;Temperatura máxima (°C);366;0;366;0,00
+Basora;1984;Temperatura mínima (°C);366;0;366;0,00
+Basora;1984;Velocidad media del viento (m/s);366;0;366;0,00
+Basora;1984;Velocidad máxima sostenida del viento (m/s);366;0;366;0,00
+Basora;1985;Amplitud térmica (°C);365;0;365;0,00
+Basora;1985;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1985;Precipitación registrada (mm);365;0;365;0,00
+Basora;1985;Presión media al nivel del mar (hPa);365;0;365;0,00
+Basora;1985;Punto de rocío medio (°C);365;0;365;0,00
+Basora;1985;Temperatura media (°C);365;0;365;0,00
+Basora;1985;Temperatura máxima (°C);365;0;365;0,00
+Basora;1985;Temperatura mínima (°C);365;0;365;0,00
+Basora;1985;Velocidad media del viento (m/s);365;0;365;0,00
+Basora;1985;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Basora;1986;Amplitud térmica (°C);365;0;365;0,00
+Basora;1986;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1986;Precipitación registrada (mm);365;0;365;0,00
+Basora;1986;Presión media al nivel del mar (hPa);365;0;365;0,00
+Basora;1986;Punto de rocío medio (°C);365;0;365;0,00
+Basora;1986;Temperatura media (°C);365;0;365;0,00
+Basora;1986;Temperatura máxima (°C);365;0;365;0,00
+Basora;1986;Temperatura mínima (°C);365;0;365;0,00
+Basora;1986;Velocidad media del viento (m/s);365;0;365;0,00
+Basora;1986;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Basora;1987;Amplitud térmica (°C);365;0;365;0,00
+Basora;1987;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1987;Precipitación registrada (mm);365;0;365;0,00
+Basora;1987;Presión media al nivel del mar (hPa);365;0;365;0,00
+Basora;1987;Punto de rocío medio (°C);365;0;365;0,00
+Basora;1987;Temperatura media (°C);365;0;365;0,00
+Basora;1987;Temperatura máxima (°C);365;0;365;0,00
+Basora;1987;Temperatura mínima (°C);365;0;365;0,00
+Basora;1987;Velocidad media del viento (m/s);365;0;365;0,00
+Basora;1987;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Basora;1988;Amplitud térmica (°C);366;25;341;6,83
+Basora;1988;Precipitación con cobertura de 24 h (mm);366;0;366;0,00
+Basora;1988;Precipitación registrada (mm);366;24;342;6,56
+Basora;1988;Presión media al nivel del mar (hPa);366;20;346;5,46
+Basora;1988;Punto de rocío medio (°C);366;23;343;6,28
+Basora;1988;Temperatura media (°C);366;25;341;6,83
+Basora;1988;Temperatura máxima (°C);366;25;341;6,83
+Basora;1988;Temperatura mínima (°C);366;25;341;6,83
+Basora;1988;Velocidad media del viento (m/s);366;16;350;4,37
+Basora;1988;Velocidad máxima sostenida del viento (m/s);366;14;352;3,83
+Basora;1989;Amplitud térmica (°C);365;230;135;63,01
+Basora;1989;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1989;Precipitación registrada (mm);365;218;147;59,73
+Basora;1989;Presión media al nivel del mar (hPa);365;229;136;62,74
+Basora;1989;Punto de rocío medio (°C);365;224;141;61,37
+Basora;1989;Temperatura media (°C);365;230;135;63,01
+Basora;1989;Temperatura máxima (°C);365;230;135;63,01
+Basora;1989;Temperatura mínima (°C);365;230;135;63,01
+Basora;1989;Velocidad media del viento (m/s);365;224;141;61,37
+Basora;1989;Velocidad máxima sostenida del viento (m/s);365;217;148;59,45
+Basora;1990;Amplitud térmica (°C);365;207;158;56,71
+Basora;1990;Precipitación con cobertura de 24 h (mm);365;2;363;0,55
+Basora;1990;Precipitación registrada (mm);365;200;165;54,79
+Basora;1990;Presión media al nivel del mar (hPa);365;207;158;56,71
+Basora;1990;Punto de rocío medio (°C);365;206;159;56,44
+Basora;1990;Temperatura media (°C);365;207;158;56,71
+Basora;1990;Temperatura máxima (°C);365;207;158;56,71
+Basora;1990;Temperatura mínima (°C);365;207;158;56,71
+Basora;1990;Velocidad media del viento (m/s);365;206;159;56,44
+Basora;1990;Velocidad máxima sostenida del viento (m/s);365;200;165;54,79
+Basora;1991;Amplitud térmica (°C);365;0;365;0,00
+Basora;1991;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1991;Precipitación registrada (mm);365;0;365;0,00
+Basora;1991;Presión media al nivel del mar (hPa);365;0;365;0,00
+Basora;1991;Punto de rocío medio (°C);365;0;365;0,00
+Basora;1991;Temperatura media (°C);365;0;365;0,00
+Basora;1991;Temperatura máxima (°C);365;0;365;0,00
+Basora;1991;Temperatura mínima (°C);365;0;365;0,00
+Basora;1991;Velocidad media del viento (m/s);365;0;365;0,00
+Basora;1991;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Basora;1992;Amplitud térmica (°C);366;0;366;0,00
+Basora;1992;Precipitación con cobertura de 24 h (mm);366;0;366;0,00
+Basora;1992;Precipitación registrada (mm);366;0;366;0,00
+Basora;1992;Presión media al nivel del mar (hPa);366;0;366;0,00
+Basora;1992;Punto de rocío medio (°C);366;0;366;0,00
+Basora;1992;Temperatura media (°C);366;0;366;0,00
+Basora;1992;Temperatura máxima (°C);366;0;366;0,00
+Basora;1992;Temperatura mínima (°C);366;0;366;0,00
+Basora;1992;Velocidad media del viento (m/s);366;0;366;0,00
+Basora;1992;Velocidad máxima sostenida del viento (m/s);366;0;366;0,00
+Basora;1993;Amplitud térmica (°C);365;0;365;0,00
+Basora;1993;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1993;Precipitación registrada (mm);365;0;365;0,00
+Basora;1993;Presión media al nivel del mar (hPa);365;0;365;0,00
+Basora;1993;Punto de rocío medio (°C);365;0;365;0,00
+Basora;1993;Temperatura media (°C);365;0;365;0,00
+Basora;1993;Temperatura máxima (°C);365;0;365;0,00
+Basora;1993;Temperatura mínima (°C);365;0;365;0,00
+Basora;1993;Velocidad media del viento (m/s);365;0;365;0,00
+Basora;1993;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Basora;1994;Amplitud térmica (°C);365;0;365;0,00
+Basora;1994;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1994;Precipitación registrada (mm);365;0;365;0,00
+Basora;1994;Presión media al nivel del mar (hPa);365;0;365;0,00
+Basora;1994;Punto de rocío medio (°C);365;0;365;0,00
+Basora;1994;Temperatura media (°C);365;0;365;0,00
+Basora;1994;Temperatura máxima (°C);365;0;365;0,00
+Basora;1994;Temperatura mínima (°C);365;0;365;0,00
+Basora;1994;Velocidad media del viento (m/s);365;0;365;0,00
+Basora;1994;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Basora;1995;Amplitud térmica (°C);365;0;365;0,00
+Basora;1995;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1995;Precipitación registrada (mm);365;0;365;0,00
+Basora;1995;Presión media al nivel del mar (hPa);365;0;365;0,00
+Basora;1995;Punto de rocío medio (°C);365;0;365;0,00
+Basora;1995;Temperatura media (°C);365;0;365;0,00
+Basora;1995;Temperatura máxima (°C);365;0;365;0,00
+Basora;1995;Temperatura mínima (°C);365;0;365;0,00
+Basora;1995;Velocidad media del viento (m/s);365;0;365;0,00
+Basora;1995;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Basora;1996;Amplitud térmica (°C);366;0;366;0,00
+Basora;1996;Precipitación con cobertura de 24 h (mm);366;0;366;0,00
+Basora;1996;Precipitación registrada (mm);366;0;366;0,00
+Basora;1996;Presión media al nivel del mar (hPa);366;0;366;0,00
+Basora;1996;Punto de rocío medio (°C);366;0;366;0,00
+Basora;1996;Temperatura media (°C);366;0;366;0,00
+Basora;1996;Temperatura máxima (°C);366;0;366;0,00
+Basora;1996;Temperatura mínima (°C);366;0;366;0,00
+Basora;1996;Velocidad media del viento (m/s);366;0;366;0,00
+Basora;1996;Velocidad máxima sostenida del viento (m/s);366;0;366;0,00
+Basora;1997;Amplitud térmica (°C);365;0;365;0,00
+Basora;1997;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1997;Precipitación registrada (mm);365;0;365;0,00
+Basora;1997;Presión media al nivel del mar (hPa);365;0;365;0,00
+Basora;1997;Punto de rocío medio (°C);365;0;365;0,00
+Basora;1997;Temperatura media (°C);365;0;365;0,00
+Basora;1997;Temperatura máxima (°C);365;0;365;0,00
+Basora;1997;Temperatura mínima (°C);365;0;365;0,00
+Basora;1997;Velocidad media del viento (m/s);365;0;365;0,00
+Basora;1997;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Basora;1998;Amplitud térmica (°C);365;0;365;0,00
+Basora;1998;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1998;Precipitación registrada (mm);365;0;365;0,00
+Basora;1998;Presión media al nivel del mar (hPa);365;0;365;0,00
+Basora;1998;Punto de rocío medio (°C);365;0;365;0,00
+Basora;1998;Temperatura media (°C);365;0;365;0,00
+Basora;1998;Temperatura máxima (°C);365;0;365;0,00
+Basora;1998;Temperatura mínima (°C);365;0;365;0,00
+Basora;1998;Velocidad media del viento (m/s);365;0;365;0,00
+Basora;1998;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Basora;1999;Amplitud térmica (°C);365;0;365;0,00
+Basora;1999;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;1999;Precipitación registrada (mm);365;0;365;0,00
+Basora;1999;Presión media al nivel del mar (hPa);365;0;365;0,00
+Basora;1999;Punto de rocío medio (°C);365;0;365;0,00
+Basora;1999;Temperatura media (°C);365;0;365;0,00
+Basora;1999;Temperatura máxima (°C);365;0;365;0,00
+Basora;1999;Temperatura mínima (°C);365;0;365;0,00
+Basora;1999;Velocidad media del viento (m/s);365;0;365;0,00
+Basora;1999;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Basora;2000;Amplitud térmica (°C);366;0;366;0,00
+Basora;2000;Precipitación con cobertura de 24 h (mm);366;0;366;0,00
+Basora;2000;Precipitación registrada (mm);366;0;366;0,00
+Basora;2000;Presión media al nivel del mar (hPa);366;0;366;0,00
+Basora;2000;Punto de rocío medio (°C);366;0;366;0,00
+Basora;2000;Temperatura media (°C);366;0;366;0,00
+Basora;2000;Temperatura máxima (°C);366;0;366;0,00
+Basora;2000;Temperatura mínima (°C);366;0;366;0,00
+Basora;2000;Velocidad media del viento (m/s);366;0;366;0,00
+Basora;2000;Velocidad máxima sostenida del viento (m/s);366;0;366;0,00
+Basora;2001;Amplitud térmica (°C);365;0;365;0,00
+Basora;2001;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;2001;Precipitación registrada (mm);365;0;365;0,00
+Basora;2001;Presión media al nivel del mar (hPa);365;0;365;0,00
+Basora;2001;Punto de rocío medio (°C);365;0;365;0,00
+Basora;2001;Temperatura media (°C);365;0;365;0,00
+Basora;2001;Temperatura máxima (°C);365;0;365;0,00
+Basora;2001;Temperatura mínima (°C);365;0;365;0,00
+Basora;2001;Velocidad media del viento (m/s);365;0;365;0,00
+Basora;2001;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Basora;2002;Amplitud térmica (°C);365;0;365;0,00
+Basora;2002;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;2002;Precipitación registrada (mm);365;0;365;0,00
+Basora;2002;Presión media al nivel del mar (hPa);365;0;365;0,00
+Basora;2002;Punto de rocío medio (°C);365;0;365;0,00
+Basora;2002;Temperatura media (°C);365;0;365;0,00
+Basora;2002;Temperatura máxima (°C);365;0;365;0,00
+Basora;2002;Temperatura mínima (°C);365;0;365;0,00
+Basora;2002;Velocidad media del viento (m/s);365;0;365;0,00
+Basora;2002;Velocidad máxima sostenida del viento (m/s);365;0;365;0,00
+Basora;2003;Amplitud térmica (°C);365;92;273;25,21
+Basora;2003;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;2003;Precipitación registrada (mm);365;79;286;21,64
+Basora;2003;Presión media al nivel del mar (hPa);365;0;365;0,00
+Basora;2003;Punto de rocío medio (°C);365;93;272;25,48
+Basora;2003;Temperatura media (°C);365;93;272;25,48
+Basora;2003;Temperatura máxima (°C);365;93;272;25,48
+Basora;2003;Temperatura mínima (°C);365;92;273;25,21
+Basora;2003;Velocidad media del viento (m/s);365;93;272;25,48
+Basora;2003;Velocidad máxima sostenida del viento (m/s);365;93;272;25,48
+Basora;2004;Amplitud térmica (°C);366;365;1;99,73
+Basora;2004;Precipitación con cobertura de 24 h (mm);366;0;366;0,00
+Basora;2004;Precipitación registrada (mm);366;327;39;89,34
+Basora;2004;Presión media al nivel del mar (hPa);366;0;366;0,00
+Basora;2004;Punto de rocío medio (°C);366;365;1;99,73
+Basora;2004;Temperatura media (°C);366;365;1;99,73
+Basora;2004;Temperatura máxima (°C);366;365;1;99,73
+Basora;2004;Temperatura mínima (°C);366;365;1;99,73
+Basora;2004;Velocidad media del viento (m/s);366;365;1;99,73
+Basora;2004;Velocidad máxima sostenida del viento (m/s);366;365;1;99,73
+Basora;2005;Amplitud térmica (°C);365;364;1;99,73
+Basora;2005;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;2005;Precipitación registrada (mm);365;326;39;89,32
+Basora;2005;Presión media al nivel del mar (hPa);365;0;365;0,00
+Basora;2005;Punto de rocío medio (°C);365;364;1;99,73
+Basora;2005;Temperatura media (°C);365;364;1;99,73
+Basora;2005;Temperatura máxima (°C);365;364;1;99,73
+Basora;2005;Temperatura mínima (°C);365;364;1;99,73
+Basora;2005;Velocidad media del viento (m/s);365;364;1;99,73
+Basora;2005;Velocidad máxima sostenida del viento (m/s);365;364;1;99,73
+Basora;2006;Amplitud térmica (°C);365;358;7;98,08
+Basora;2006;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;2006;Precipitación registrada (mm);365;314;51;86,03
+Basora;2006;Presión media al nivel del mar (hPa);365;0;365;0,00
+Basora;2006;Punto de rocío medio (°C);365;358;7;98,08
+Basora;2006;Temperatura media (°C);365;358;7;98,08
+Basora;2006;Temperatura máxima (°C);365;358;7;98,08
+Basora;2006;Temperatura mínima (°C);365;358;7;98,08
+Basora;2006;Velocidad media del viento (m/s);365;358;7;98,08
+Basora;2006;Velocidad máxima sostenida del viento (m/s);365;358;7;98,08
+Basora;2007;Amplitud térmica (°C);365;363;2;99,45
+Basora;2007;Precipitación con cobertura de 24 h (mm);365;0;365;0,00
+Basora;2007;Precipitación registrada (mm);365;327;38;89,59
+Basora;2007;Presión media al nivel del mar (hPa);365;0;365;0,00
+Basora;2007;Punto de rocío medio (°C);365;363;2;99,45
+Basora;2007;Temperatura media (°C);365;363;2;99,45
+Basora;2007;Temperatura máxima (°C);365;363;2;99,45
+Basora;2007;Temperatura mínima (°C);365;363;2;99,45
+Basora;2007;Velocidad media del viento (m/s);365;363;2;99,45
+Basora;2007;Velocidad máxima sostenida del viento (m/s);365;363;2;99,45
+Basora;2008;Amplitud térmica (°C);366;43;323;11,75
+Basora;2008;Precipitación con cobertura de 24 h (mm);366;0;366;0,00
+Basora;2008;Precipitación registrada (mm);366;39;327;10,66
+Basora;2008;Presión media al nivel del mar (hPa);366;0;366;0,00
+Basora;2008;Punto de rocío medio (°C);366;43;323;11,75
+Basora;2008;Temperatura media (°C);366;43;323;11,75
+Basora;2008;Temperatura máxima (°C);366;43;323;11,75
+Basora;2008;Temperatura mínima (°C);366;43;323;11,75
+Basora;2008;Velocidad media del viento (m/s);366;43;323;11,75
+Basora;2008;Velocidad máxima sostenida del viento (m/s);366;43;323;11,75
+Basora;2009;Amplitud térmica (°C);365;10;355;2,74
+Basora;2009;Precipitación con cobertura de 24 h (mm);365;1;364;0,27
+Basora;2009;Precipitación registrada (mm);365;10;355;2,74
+Basora;2009;Presión media al nivel del mar (hPa);365;5;360;1,37
+Basora;2009;Punto de rocío medio (°C);365;10;355;2,74
+Basora;2009;Temperatura media (°C);365;10;355;2,74
+Basora;2009;Temperatura máxima (°C);365;10;355;2,74
+Basora;2009;Temperatura mínima (°C);365;10;355;2,74
+Basora;2009;Velocidad media del viento (m/s);365;10;355;2,74
+Basora;2009;Velocidad máxima sostenida del viento (m/s);365;10;355;2,74
+Basora;2010;Amplitud térmica (°C);365;272;93;74,52
+Basora;2010;Precipitación con cobertura de 24 h (mm);365;52;313;14,25
+Basora;2010;Precipitación registrada (mm);365;269;96;73,70
+Basora;2010;Presión media al nivel del mar (hPa);365;191;174;52,33
+Basora;2010;Punto de rocío medio (°C);365;272;93;74,52
+Basora;2010;Temperatura media (°C);365;272;93;74,52
+Basora;2010;Temperatura máxima (°C);365;272;93;74,52
+Basora;2010;Temperatura mínima (°C);365;272;93;74,52
+Basora;2010;Velocidad media del viento (m/s);365;269;96;73,70
+Basora;2010;Velocidad máxima sostenida del viento (m/s);365;269;96;73,70
 Basora;2011;Amplitud térmica (°C);365;363;2;99,45
 Basora;2011;Precipitación con cobertura de 24 h (mm);365;159;206;43,56
 Basora;2011;Precipitación registrada (mm);365;354;11;96,99
@@ -279,3 +1469,13 @@ Basora;2024;Temperatura máxima (°C);366;352;14;96,17
 Basora;2024;Temperatura mínima (°C);366;352;14;96,17
 Basora;2024;Velocidad media del viento (m/s);366;352;14;96,17
 Basora;2024;Velocidad máxima sostenida del viento (m/s);366;351;15;95,90
+Basora;2025;Amplitud térmica (°C);365;231;134;63,29
+Basora;2025;Precipitación con cobertura de 24 h (mm);365;151;214;41,37
+Basora;2025;Precipitación registrada (mm);365;230;135;63,01
+Basora;2025;Presión media al nivel del mar (hPa);365;175;190;47,95
+Basora;2025;Punto de rocío medio (°C);365;231;134;63,29
+Basora;2025;Temperatura media (°C);365;231;134;63,29
+Basora;2025;Temperatura máxima (°C);365;231;134;63,29
+Basora;2025;Temperatura mínima (°C);365;231;134;63,29
+Basora;2025;Velocidad media del viento (m/s);365;231;134;63,29
+Basora;2025;Velocidad máxima sostenida del viento (m/s);365;231;134;63,29

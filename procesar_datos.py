@@ -10,8 +10,7 @@ import pandas as pd
 CARPETA = Path(__file__).resolve().parent
 SALIDA = CARPETA / 'datos_procesados'
 
-ANIO_INICIAL = 2011
-ANIO_FINAL = 2024
+
 
 
 # ============================================================
@@ -104,13 +103,6 @@ def procesar(archivo):
         errors='raise'
     )
 
-    # Seleccionar los años de interés
-    df = df[
-        df['Fecha'].dt.year.between(
-            ANIO_INICIAL, ANIO_FINAL
-        )
-    ].copy()
-
     # Comprobar que existen datos
     if df.empty:
         raise ValueError(
@@ -140,6 +132,8 @@ def procesar(archivo):
     # Crear un calendario completo
     # --------------------------------------------------------
 
+    ANIO_INICIAL = df.index.min().year
+    ANIO_FINAL = df.index.max().year
     calendario = pd.date_range(
         f'{ANIO_INICIAL}-01-01',
         f'{ANIO_FINAL}-12-31',
@@ -270,7 +264,7 @@ def procesar(archivo):
 
     archivo_salida = (
         SALIDA
-        / f'{ciudad}_{ANIO_INICIAL}_{ANIO_FINAL}_limpio.csv'
+        / f'{ciudad}_completo_limpio.csv'
     )
 
     # Recuperar Fecha como columna normal para exportarla
@@ -341,7 +335,7 @@ def procesar(archivo):
 def main():
 
     print('Iniciando procesamiento de datos NOAA...')
-    print(f'Periodo: {ANIO_INICIAL}-{ANIO_FINAL}')
+
 
     # Buscar los CSV organizados junto al programa
 
