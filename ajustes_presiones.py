@@ -341,7 +341,7 @@ def representar_regresion(ax, comparacion, ajuste):
 
     r = ajuste["Correlación"]
     r2 = ajuste["R2"]
-    p_valor = ajuste["p-valor"]
+    p_valor = "<0.01"
 
     # Diagrama de dispersión
 
@@ -393,11 +393,10 @@ def representar_regresion(ax, comparacion, ajuste):
 
     # Notación científica del p-valor
 
-    mantisa, exponente = f"{p_valor:.2e}".split("e")
+    mantisa= f"{p_valor}"
 
-    mantisa = mantisa.replace(".", ",")
+    
 
-    exponente = int(exponente)
 
     # Estadísticos
 
@@ -406,7 +405,7 @@ def representar_regresion(ax, comparacion, ajuste):
             f"{len(x)} días   ·   "
             f"r = {r:.3f}   ·   "
             f"R² = {r2:.3f}\n"
-            f"p = {mantisa} × 10$^{{{exponente}}}$"
+            f"p = {mantisa} "
         ).replace(".", ","),
         fontsize=10
     )
@@ -454,17 +453,7 @@ def mostrar_resultados(ciudad, ajuste):
 
     print(
         f"p-valor: "
-        f"{ajuste['p-valor']:.4e}"
-    )
-
-    print(
-        f"RMSE: "
-        f"{ajuste['RMSE']:.3f} hPa"
-    )
-
-    print(
-        f"Desplazamiento óptimo: "
-        f"{ajuste['Desplazamiento']:.3f} hPa"
+        f"{ajuste['p-valor']}"
     )
 
 

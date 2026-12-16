@@ -74,6 +74,87 @@ def leer_beauchamp():
     print(f"Observaciones disponibles: {len(df)}")
 
     return df
+# ============================================================
+# LECTURA Y CÁLCULO DE MEDIAS DIARIAS DE BEAUCHAMP
+# ============================================================
+
+def leer_beauchamp_medias_diarias():
+
+    print("\nLeyendo observaciones de Beauchamp...")
+
+    df = pd.read_csv(
+        ARCHIVO_HISTORICO,
+        sep=";",
+        decimal=",",
+        encoding="utf-8-sig",
+        parse_dates=["Fecha"]
+    )
+
+    # Eliminar observaciones sin temperatura
+
+    df = df.dropna(subset=[T_HIST]).copy()
+
+    print(f"Observaciones originales: {len(df)}")
+
+    # Agrupar por localidad y fecha completa
+
+    diarias = (
+        df.groupby(["Localidad", "Fecha"])[T_HIST]
+        .agg(["mean", "count"])
+        .reset_index()
+    )
+
+    # Renombrar columnas
+
+    diarias = diarias.rename(
+        columns={
+            "mean": T_HIST,
+            "count": "Número de observaciones"
+        }
+    )
+
+    # Recuperar el año de observación
+
+    diarias["Año"] = diarias["Fecha"].dt.year
+
+    # Resumen de disponibilidad
+
+    print("\nNúmero de días por localidad:")
+
+    print(
+        diarias.groupby("Localidad").size()
+    )
+
+    print("\nDistribución de observaciones diarias:")
+
+    print(
+        pd.crosstab(
+            diarias["Localidad"],
+            diarias["Número de observaciones"]
+        )
+    )
+
+    # Guardar las medias diarias en CSV
+
+    RESULTADOS.mkdir(exist_ok=True)
+
+    archivo = RESULTADOS / "medias_diarias_beauchamp.csv"
+
+    diarias.to_csv(
+        archivo,
+        sep=";",
+        decimal=",",
+        encoding="utf-8-sig",
+        index=False
+    )
+
+    # Construir el calendario común para la gráfica
+
+    diarias["Fecha gráfica"] = diarias["Fecha"].map(
+        lambda fecha: fecha.replace(year=2000)
+    )
+
+    return diarias
 
 
 # ============================================================
